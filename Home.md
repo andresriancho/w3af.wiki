@@ -1,0 +1,1 @@
+Welcome to the w3af wiki!
