@@ -49,23 +49,6 @@ Total smoke tests time: 136 seconds. PASS!
   * OS detection needs to be in the core (near 404 fingerprinting). Add also ICMP fingerprinting and filename case sensitiviness index.html vs. indEX.html in URLs.
   * Review this comment and the associated code: "This except clause will catch unexpected errors For the first N errors, return an empty response... Then a w3afMustStopException will be raised"
 
-## Strategy
- * Define Queue.Queue sizes for all input and output Queues in consumers so that they don't consume huge amounts of memory.
- * Status
-  * Show progress and status in some meaningful way in both consoleUI and gtkUI
-  * Fix this error: "Current value can never be greater than max value!"
- * Add a one-time "show and accept" window for w3af's disclaimer (core/data/constants/disclaimer.py):
-  * GUI support is still missing, Console is done.
-
-## Audit
-  * All audit plugins need to have unittests. Missing unittest:
-   * redos.py . ''Shay Chen ‏@sectooladdict: try the premium login page of the latest puzzlemall. Watch http://www.youtube.com/watch?v=3k_eJ1bcCro&feature=plcp''
-   * csrf.py. Waiting for answer from Taras on algorithm used.
-   * frontpage.py #> Need to define how to test it without a Windows environment
-  * The plugins that require a thread-safe fix are:
-   * redos.py 
-   * csrf.py (but it is a work in progress).
-
 ## Attack
  * All attack plugins should use shell_identifiers to extract information.
  * Attack plugins should support the case when the application returns the expected command output more than once.
