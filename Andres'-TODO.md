@@ -1,4 +1,6 @@
-Reminder of things to do for the [threading2](https://github.com/andresriancho/w3af/tree/threading2) branch:
+# Introduction
+
+Comments and results of the [threading2 milestone](https://github.com/andresriancho/w3af/issues?labels=&milestone=2&page=1&state=open) which relates to the [threading2 branch](https://github.com/andresriancho/w3af/tree/threading2)
 
 # Blockers
 
@@ -37,44 +39,6 @@ Total smoke tests time: 136 seconds. PASS!
 </td></tr><tr><td></td><td>infrastructure</td><td><strong>FAIL</strong></td><td>None
 </td></tr><tr><td></td><td>output</td><td><strong>FAIL</strong></td><td>None
 </td></tr></table>
-
-* Unittest GTK_UI:
-    * ~~[wiki:GUITestingRequirements Decide which one w3af is going to use]~~. Done: dogtail.
-    * Generic UI tests:
-        * Click around the UI, open all tools and close them, open help from menu, etc.
-        * Perform a valid scan and verify vulnerabilities appear in log and KB; exploit the vulnerability and execute a command in the shell; execute a payload in the shell
-        * Perform a valid scan and verify vulnerabilities appear in log and KB; clear results; perform a scan with different configuration and verify results
-        * Perform a scan to an invalid URL, check that the error is handled
-        * Perform a scan to an invalid URL, correct the error and run a scan to a valid URL, verify the results
-        * Perform a scan to a URL that's offline
-        * Perform a scan to a valid URL with no plugins
-        * Try to start a scan without saving the plugin options
-        * Create a profile with 1 enabled plugin from each family, click on "Empty Profile" and then back on the newly created plugin. Verify that the configuration is there.
-    * Tools test:
-        * Manual request editor:
-            * Send request to a local web server, assert at the web server level that the information is correct
-            * Try to send and invalid request, assert exception correctly handled
-            * Send a request to an offline web server
-   * Fuzzy request editor:
-    * Send N requests to a local web server, assert at the web server level that the information is correct
-    * Try to send and invalid request, assert exception correctly handled
-    * Send a request to an offline web server
-   * Encode/Decode tool:
-    * Decode using URL encoding
-    * Encode using URL encoding
-    * Decode invalid data using base64
-   * Export request tool:
-    * Export request to python
-    * Export request to html
-    * Export request to ajax
-    * Export request to ruby
-   * Local Proxy:
-    * Send request using urllib2 configured to go through the proxy, do not modify and forward to the remote server
-    * Send request using urllib2 configured to go through the proxy, modify and forward to the remote server
-    * Send request to an offline URL using urllib2 configured to go through the proxy, forward to the remote server
-  * Unittest GTK_UI lsp command output (./w3af_console -n -s scripts/script-local_file_include-payload-debug.w3af)
-  * Unittest GTK_UI running payload without parameters
-  * Unittest GTK_UI running payload with parameters
 
 # Must-Haves #
 
