@@ -2,7 +2,7 @@
 
 Comments and results of the [threading2 milestone](https://github.com/andresriancho/w3af/issues?labels=&milestone=2&page=1&state=open) which relates to the [threading2 branch](https://github.com/andresriancho/w3af/tree/threading2)
 
-# Blockers
+# Tests results
 
 * All **smoke tests** need to PASS and run in less than 2 minutes.
 
@@ -40,16 +40,3 @@ Total smoke tests time: 136 seconds. PASS!
 </td></tr><tr><td></td><td>output</td><td><strong>FAIL</strong></td><td>None
 </td></tr></table>
 
-# Must-Haves #
-
-## Core
-  * Verify if error handling works as expected and unittest all of it:
-    * Ctrl+C does what we expect (in both console and gui)
-    * Ctrl+C still stops the crawl process? Verify documentation.
-  * OS detection needs to be in the core (near 404 fingerprinting). Add also ICMP fingerprinting and filename case sensitiviness index.html vs. indEX.html in URLs.
-  * Review this comment and the associated code: "This except clause will catch unexpected errors For the first N errors, return an empty response... Then a w3afMustStopException will be raised"
-
-## Attack
- * All attack plugins should use shell_identifiers to extract information.
- * Attack plugins should support the case when the application returns the expected command output more than once.
- * Make sure the fast_exploit works with the vulnerability templates
