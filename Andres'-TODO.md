@@ -1,4 +1,4 @@
-Reminder of things to do for the [https://sourceforge.net/apps/trac/w3af/browser/branches/threading2 threading2] branch:
+Reminder of things to do for the [threading2](https://github.com/andresriancho/w3af/tree/threading2) branch:
 
 # Blockers
 
