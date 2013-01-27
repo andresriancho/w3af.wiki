@@ -1,4 +1,8 @@
+## Introduction
+
 This is just an email template that I've been using for a while when someone contacts me directly to my personal email address about something related to w3af that should go to the w3af-users or w3af-develop mailing lists. Posted here so I don't loose it.
+
+## Email
 
 NAMEHERE,
 
