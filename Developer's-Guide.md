@@ -111,6 +111,12 @@ After creating a copy of our repository we'll continue to work on it, so your co
 
 Only contributors with write access to the repository can create branches in it. **We encourage the creation of branches for anything that takes more than one day of work.** Please also keep your branch updated with master if you're going to develop using branches!
 
+Before you submit a pull request please make sure:
+ * You're submitting it against the master branch.
+ * Provide a good description of what your doing and why.
+ * Provide tests that cover your changes.
+ * Try to run the tests locally first.
+
 # GIT tricks
 
 [git-extras](https://github.com/visionmedia/git-extras) provides many interesting shortcuts for the developer. Some of them are:
