@@ -8,3 +8,7 @@ The w3af project has grown substantially over the years and when migrating from 
  * [w3af-moth](https://github.com/andresriancho/w3af-moth) a set of vulnerable scripts to test w3af
  * [w3af-qa](https://github.com/andresriancho/w3af-qa) QA related stuff
  * [w3af-misc](https://github.com/andresriancho/w3af-misc) Misc files, performance tests, etc.
+
+# Shortcuts
+
+ * [Developer's Guide](https://github.com/andresriancho/w3af/wiki/Developer's-Guide)
