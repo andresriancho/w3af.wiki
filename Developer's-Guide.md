@@ -79,7 +79,7 @@ Keep in mind that we don't usually add new dependencies to the project, and if w
  * The library is stable and maintained
  * Unless there is no other way around it, we recommend using pure-python libraries.
  * Since this changes the packaging of w3af, please ask in w3af-develop about adding a new dependency
- * If a new dependency is added you need to check for correct installation at the dependencyCheck.py files. There is one file that checks w3af-wide dependencies and another that checks the dependencies for the GTK user interface. Make sure you modify the corresponding file.
+ * If a new dependency is added you need to check for correct installation at the dependency_check.py files. There is one file that checks w3af-wide dependencies and another that checks the dependencies for the GTK user interface. Make sure you modify the corresponding file.
 
 ## Branch, Fork and Pull requests
 
@@ -87,13 +87,14 @@ If you want to contribute with the w3af project the best way is to follow the [f
 
 After creating a copy of our repository we'll continue to work on it, so your copy will get outdated. In order to have a fresh copy please use these commands:
 
-    # assumes you have already created a fork of a repo
+    # First, create a fork by clicking [here](https://github.com/andresriancho/w3af/fork)
  
-    # create a clone of the fork specified by "forkURL" and call it forkedRepo
-    git clone "forkURL" forkedRepo
+    # Clone w3af's fork from your github user URL and call it w3af_<user>. Make sure you
+    # replace both instances of <user> in the next line
+    git clone git@github.com:<user>/w3af.git w3af_<user>
  
-    # set a remote for the upstream repository
-    git remote add upstream "upstreamURL"
+    # Set the remote upstream repository to w3af's main repo
+    git remote add upstream git@github.com:andresriancho/w3af.git
  
     # retrieve the updates from the upstream repository
     git fetch upstream
