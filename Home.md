@@ -9,7 +9,7 @@ The w3af project has grown substantially over the years and when migrating from 
  * [w3af-qa](https://github.com/andresriancho/w3af-qa) QA related stuff
  * [w3af-misc](https://github.com/andresriancho/w3af-misc) Misc files, performance tests, etc.
 
-# Reporting a bug
+# Report a bug
 
 Bugs are reported by [submitting an issue to the github tracker](https://github.com/andresriancho/w3af/issues/new).
 
