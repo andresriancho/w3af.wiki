@@ -113,7 +113,12 @@ Only contributors with write access to the repository can create branches in it.
 
 # GIT tricks
 
-Still need to verify how to achieve this, but a good idea would be to apply autopep8 in a hook that would run on all .py files before they get commited.
+[git-extras](https://github.com/visionmedia/git-extras) provides many interesting shortcuts for the developer. Some of them are:
+
+ * git-local-commits: List all commits on the local branch that have not yet been sent to origin.
+ * git-undo: Remove the latest commit
+ * git-changelog: Generate a changelog file
+ * git-release: Release a new version of the software
 
 # Releasing a new version of w3af
 
