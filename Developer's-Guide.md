@@ -40,7 +40,8 @@ Once again, please note that we use [http://www.voidspace.org.uk/python/mock/ mo
 You can run all of w3af's unittests with the following command:
 
     cd w3af/
-    nosetests --with-yanc --with-doctest --doctest-result-variable=_abc_ --doctest-tests --exclude-dir-file=exclude_dirs.txt --with-sneazr-pynotify --with-timer
+    nosetests --with-yanc --with-doctest --doctest-result-variable=_abc_ --doctest-tests \
+              --exclude-dir-file=exclude_dirs.txt --with-sneazr-pynotify --with-timer
 
 This is the content of exclude_dirs.txt:
 
