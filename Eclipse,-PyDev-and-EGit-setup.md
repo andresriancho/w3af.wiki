@@ -1,0 +1,1 @@
+Eclipse, PyDev and EGit setup
