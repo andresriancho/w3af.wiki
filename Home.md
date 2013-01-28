@@ -1,6 +1,6 @@
-Welcome to the w3af wiki! Please view the pages section of this wiki in order to get an index of all the pages we've created.
+Welcome to the w3af wiki! Please view the [index](https://github.com/andresriancho/w3af/wiki/_pages) for this wiki in order to get a complete list of all available content.
 
-The w3af project has grown substancially over the years and when migrating from the SVN server to GIT we decided to create different repositories to reduce the time required by users to get w3af by cloning the main repository and also to organize the development. These are all our repositories:
+The w3af project has grown substantially over the years and when migrating from the SVN server to GIT we decided to create different repositories to reduce the time required by users to get w3af by cloning the main repository and also to organize the development. These are all our repositories:
 
  * [w3af](https://github.com/andresriancho/w3af) the web application scanner source code
  * [w3af-packages](https://github.com/andresriancho/w3af-packages) packages for installing w3af in different operating systems
