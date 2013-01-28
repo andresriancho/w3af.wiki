@@ -81,7 +81,7 @@ Keep in mind that we don't usually add new dependencies to the project, and if w
  * Since this changes the packaging of w3af, please ask in w3af-develop about adding a new dependency
  * If a new dependency is added you need to check for correct installation at the dependency_check.py files. There is one file that checks w3af-wide dependencies and another that checks the dependencies for the GTK user interface. Make sure you modify the corresponding file.
 
-## Branch, Fork and Pull requests
+# Branch, Fork and Pull requests
 
 If you want to contribute with the w3af project the best way is to follow the [fork](https://help.github.com/articles/fork-a-repo) and [pull-request](https://help.github.com/articles/using-pull-requests) methodology. If you're not a developer this basically means you'll create a copy of w3af's repository, apply your changes, and then send your changes back to us using a pull-request.
 
@@ -111,7 +111,7 @@ After creating a copy of our repository we'll continue to work on it, so your co
 
 Only contributors with write access to the repository can create branches in it. **We encourage the creation of branches for anything that takes more than one day of work.** Please also keep your branch updated with master if you're going to develop using branches!
 
-## GIT tricks
+# GIT tricks
 
 Still need to verify how to achieve this, but a good idea would be to apply autopep8 in a hook that would run on all .py files before they get commited.
 
