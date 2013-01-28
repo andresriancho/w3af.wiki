@@ -85,60 +85,36 @@ Keep in mind that we don't usually add new dependencies to the project, and if w
  * Since this changes the packaging of w3af, please ask in w3af-develop about adding a new dependency
  * If a new dependency is added you need to check for correct installation at the dependencyCheck.py files. There is one file that checks w3af-wide dependencies and another that checks the dependencies for the GTK user interface. Make sure you modify the corresponding file.
 
-## Branches and merges with SVN
+## Branch, Fork and Pull requests
 
-When one of our contributors / developers works on a massive change, those changes must be performed in a branch. Creating a new branch is trivial:
+If you want to contribute with the w3af project the best way is to follow the [fork](https://help.github.com/articles/fork-a-repo) and [pull-request](https://help.github.com/articles/using-pull-requests) methodology. If you're not a developer this basically means you'll create a copy of w3af's repository, apply your changes, and then send your changes back to us using a pull-request.
 
-    svn copy https://w3af.svn.sourceforge.net/svnroot/w3af/trunk https://w3af.svn.sourceforge.net/svnroot/w3af/branches/abc -m "Creating new branch for abc"
+After creating a copy of our repository we'll continue to work on it, so your copy will get outdated. In order to have a fresh copy please use these commands:
 
-In this example we named the branch "abc". Please make sure you replace that string with a meaningful name for your branch. Also, please keep the "Creating new branch for ..." format, so we can find new branches in the SVN log.
+    # assumes you have already created a fork of a repo
+ 
+    # create a clone of the fork specified by "forkURL" and call it forkedRepo
+    git clone "forkURL" forkedRepo
+ 
+    # set a remote for the upstream repository
+    git remote add upstream "upstreamURL"
+ 
+    # retrieve the updates from the upstream repository
+    git fetch upstream
+ 
+    # make sure that you know what you're getting from upstream and what is in your master
+    git log upstream/master ^master
+    git log ^upstream/master master
+ 
+    # if everything is good, you can merge upstream into your clone
+    git merge upstream/master
+ 
+    # now you're ready to update your fork
+    git push origin master
 
-After working for a while with your branch, it might become outdated and you'll want to *merge the changes from the trunk to your branch*. In order to perform this task you'll need to find the revision number where your branch was created (we recommend using "svn log --stop-on-copy" in the branch working copy to find it) and then run the following command in the branch directory:
+Only contributors with write access to the repository can create branches in it. **We encourage the creation of branches for anything that takes more than one day of work.** Please also keep your branch updated with master if you're going to develop using branches!
 
-    developer@host:~/w3af/branches/abc/$ svn merge -r <branch-revision>:HEAD ../../trunk/
-
-A couple of minutes later and you'll have an updated branch, ready to continue with your development efforts. The other case is less common, you finish your work at the branch and you want to *merge it to the trunk*. In this case you should follow these steps:
-
-    # Get the revision number where the branch was opened (this will be XXXX)
-    developer@host:~/w3af/branches/abc/$ svn log --stop-on-copy
-
-    # Get the latest revision number (this will be YYYY)
-    developer@host:~/w3af/trunk/$ svn up
-
-    # Verify that your trunk is clean before merging
-    developer@host:~/w3af/trunk/$ svn st
-
-    # Merge
-    developer@host:~/w3af/trunk/$ svn merge -r XXXX:YYYY ../branches/branch-name/
-
-You should also consider removing unused branches by running:
-
-    svn delete https://w3af.svn.sourceforge.net/svnroot/w3af/branches/branch-name
-
-## SVN tricks
-
-After adding a new directory, we recommend you run this in your w3af working copy:
-
-    svn propset svn:ignore '*.py[co]' path/to/new/directory/
-
-This will set the "svn:ignore" property to ignore all ".pyc" and ".pyo" files; and will help us maintain a clean "svn st". This is an example of an "svn st" before running the command:
-
-    M      plugins/discovery/pykto.py
-    ?      plugins/discovery/tests/test_http_vs_https_dist.pyc
-    ?      plugins/discovery/tests/__init__.pyc
-    ?      extlib/simplejson/decoder.pyc
-    ?      extlib/simplejson/ordered_dict.pyc
-    ?      extlib/simplejson/scanner.pyc
-    ?      extlib/simplejson/encoder.pyc
-    ?      extlib/simplejson/__init__.pyc
-    ?      core/controllers/auto_update/auto_update.pyc
-    ?      core/controllers/auto_update/__init__.pyc
-    ?      core/data/nltk_wrapper/nltk_wrapper.pyc
-    ?      core/data/nltk_wrapper/__init__.pyc
-
-And after applying the changes to the corresponding directories and commiting the changes:
-
-    M      plugins/discovery/pykto.py
+## GIT tricks
 
 Still need to verify how to achieve this, but a good idea would be to apply autopep8 in a hook that would run on all .py files before they get commited.
 
