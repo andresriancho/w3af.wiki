@@ -18,6 +18,8 @@ An alternative method for installing PyDev can be found in [this YouTube video](
 # Create the w3af project
 Also in the Eclipse main window, follow these steps:
 
+![Alt attribute text Here](images/pydev-project-setup.png)
+
  * On the main menu click "File > New > Project ..."
  * Choose "PyDev Project" from the list
  * Choose a project name, in the screenshot we used "w3af-fork"
@@ -28,3 +30,21 @@ Also in the Eclipse main window, follow these steps:
 Since we're not using EGit, we'll have to import the code from the local file system. On a console, clone your fork using this command (replace andresriancho with your github username):
 
     git clone git@github.com:andresriancho/w3af.git
+
+Once the previous steps is finished go back to Eclipse and right-click over the "w3af-fork" project, in the context menu choose "Import..." and follow these steps:
+
+ * Choose "General > File System"
+ * Click "Next"
+ * Click "Browse..." and choose the directory where your code was cloned, example: "/home/pablo/w3af/"
+ * In the leftmost tree-view choose all w3af files by clicking on "w3af"
+ * Click "Finish"
+
+This should create a directory in "/home/pablo/workspace/w3af-fork/ with all of w3af's source code. Please note that any changes you make using Eclipse will be applied to that directory and not to the one where you initially cloned your code using "git clone".
+
+That's it! You're ready to start using Eclipse to edit your Python files. Some shortcuts that might be useful:
+
+ * Ctrl+Click over a variable or function will take you to it's definition
+ * Ctrl+Shift+R opens a resource search
+
+# Improvements needed
+This document needs improvements! Please help us keep it up to date, if it doesn't work on your system let us know via our [mailing list](http://w3af.org/community) and we'll talk with you to correct it.
