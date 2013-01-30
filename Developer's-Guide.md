@@ -126,6 +126,15 @@ Before you submit a pull request please make sure:
  * git-changelog: Generate a changelog file
  * git-release: Release a new version of the software
 
+**.gitconfig** is your friend, here are some aliases we recommend (please make sure you collapse long lines into one line after copy+paste):
+
+    [alias]
+    lg = log --graph --all --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) 
+         %C(white)%s%C(reset) %C(bold white)— %an%C(reset)%C(bold yellow)%d%C(reset)' --abbrev-commit
+         --date=relative
+
+After that "git lg" should show you an easy to read, graphical output.
+
 # Releasing a new version of w3af
 
 Releasing a new version of w3af is much more than just building the new "bz2 package"! For instructions about the technical and community tasks around a release, please visit our [shipping a new release](Shipping-a-new-release) page.
