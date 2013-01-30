@@ -1,5 +1,5 @@
 # Introduction
-This guide will help you setup your Eclipse environment to develop new features for the w3af framework. The guide is focused on Ubuntu 12.04 LTS but it should work on any operating system with minor modifications.
+This guide will help you **setup your Eclipse environment to develop new features for the w3af framework**. The guide is focused on Ubuntu 12.04 LTS but it should work on any operating system with minor modifications.
 
 # Install Eclipse and plugins
 Run the following command to install Eclipse in your system:
@@ -13,7 +13,7 @@ Then, run eclipse by clicking on the Eclipse icon in your application menu. Foll
  * Choose "PyDev for Eclipse"
  * Click Next and follow the wizard until PyDev is installed
 
-An alternative method for installing PyDev can be found in [this YouTube video](http://www.youtube.com/watch?v=eSkNj2ACTRQ). Since we had many issues with the EGit installation we don't recommend it anymore for our developers (you would use the "git" command from the console anyways!).
+An **alternative method** for installing PyDev can be found in [this YouTube video](http://www.youtube.com/watch?v=eSkNj2ACTRQ). Since we had many issues with the EGit installation we don't recommend it anymore for our developers (you would use the "git" command from the console anyways!).
 
 # Create the w3af project
 Also in the Eclipse main window, follow these steps:
@@ -21,7 +21,7 @@ Also in the Eclipse main window, follow these steps:
 ![Alt attribute text Here](images/pydev-project-setup.png)
 
  * On the main menu click "File > New > Project ..."
- * Choose "PyDev Project" from the list
+ * Choose "**PyDev Project**" from the list
  * Choose a project name, in the screenshot we used "w3af-fork"
  * Setup the interpreter using auto-configure and leave all the other settings as-is
  * Click "Finish"
@@ -43,7 +43,7 @@ Once the previous steps is finished go back to Eclipse and right-click over the 
  * In the leftmost tree-view choose all w3af files by clicking on "w3af"
  * Click "Finish"
 
-This should create a directory in "/home/pablo/workspace/w3af-fork/ with all of w3af's source code. Please note that any changes you make using Eclipse will be applied to that directory and not to the one where you initially cloned your code using "git clone".
+This **should create a directory in "/home/pablo/workspace/w3af-fork/ with all of w3af's source code**. Please note that any changes you make using Eclipse will be applied to that directory and not to the one where you initially cloned your code using "git clone".
 
 That's it! You're ready to start using Eclipse to edit your Python files. Some shortcuts that might be useful:
 
