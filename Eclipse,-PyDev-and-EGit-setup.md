@@ -31,6 +31,10 @@ Since we're not using EGit, we'll have to import the code from the local file sy
 
     git clone git@github.com:andresriancho/w3af.git
 
+If the git command isn't found, please install git first:
+
+    sudo apt-get install git
+
 Once the previous steps is finished go back to Eclipse and right-click over the "w3af-fork" project, in the context menu choose "Import..." and follow these steps:
 
  * Choose "General > File System"
