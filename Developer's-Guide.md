@@ -119,6 +119,7 @@ Before you submit a pull request please make sure:
 
 # GIT tricks
 
+## Git extensions
 [git-extras](https://github.com/visionmedia/git-extras) provides many interesting shortcuts for the developer. Some of them are:
 
  * git-local-commits: List all commits on the local branch that have not yet been sent to origin.
@@ -126,6 +127,7 @@ Before you submit a pull request please make sure:
  * git-changelog: Generate a changelog file
  * git-release: Release a new version of the software
 
+## .gitconfig
 **.gitconfig** is your friend, here are some aliases we recommend (please make sure you collapse long lines into one line after copy+paste):
 
     [alias]
@@ -134,6 +136,11 @@ Before you submit a pull request please make sure:
          --date=relative
 
 After that "git lg" should show you an easy to read, graphical output.
+
+## Git commands
+ * git rev-parse HEAD: returns the latest commit
+ * git reset --hard <commit-id>: Moves the current working copy to commit-id and removes all childs from that commit from the index (git log)
+ * git for-each-ref: Show all commit-ids for the latest commit in each tag, branch, etc.
 
 # Releasing a new version of w3af
 
