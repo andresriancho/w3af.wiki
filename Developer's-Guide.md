@@ -35,7 +35,7 @@ We recommend you use pip instead of "apt-get install pylint" because you'll get 
     sudo pip install sneazr-pynotify
     sudo pip install -e git+git://github.com/andresriancho/nose-timer.git#egg=nose-timer
 
-Once again, please note that we use [http://www.voidspace.org.uk/python/mock/ mock] for writing our unittests that require mocked objects, keep that in mind when writing new unittests!
+Once again, please note that we use [mock](http://www.voidspace.org.uk/python/mock/ ) for writing our unittests that require mocked objects, keep that in mind when writing new unittests!
 
 You can run all of w3af's unittests with the following command:
 
