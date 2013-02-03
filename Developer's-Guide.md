@@ -138,9 +138,9 @@ Before you submit a pull request please make sure:
 After that "git lg" should show you an easy to read, graphical output.
 
 ## Git commands
- * git rev-parse HEAD: returns the latest commit
- * git reset --hard <commit-id>: Moves the current working copy to commit-id and removes all childs from that commit from the index (git log)
- * git for-each-ref: Show all commit-ids for the latest commit in each tag, branch, etc.
+ * `git rev-parse HEAD`: returns the latest commit
+ * `git reset --hard <commit-id>`: Moves the current working copy to commit-id and removes all childs from that commit from the index (git log)
+ * `git for-each-ref`: Show all commit-ids for the latest commit in each tag, branch, etc.
 
 # Releasing a new version of w3af
 
