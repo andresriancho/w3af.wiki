@@ -15,7 +15,7 @@ Each developer can choose his own IDE to work with w3af, but we're using Eclipse
 
 ## Extra tools
 
-pylint is a code verifier for Python. All pull requests, patches, etc. which are submitted to us via github **'must be reviewed by pylint first**'. In all systems with pip installed you can install get the latest pylint by running:
+[pylint](http://www.pylint.org/) is a code verifier for Python. All pull requests, patches, etc. which are submitted to us via github **'must be reviewed by pylint first**'. In all systems with pip installed you can install get the latest pylint by running:
 
     sudo pip install pylint --upgrade
 
