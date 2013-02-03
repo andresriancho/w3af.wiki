@@ -7,7 +7,7 @@ There are basically two different types of w3af developers:
  * **Code Hackers**: Advanced users that might identify bugs or potential improvements and simply modify a couple of files to apply their change.
  * **Developers**: Advanced users which are interested in enhancing the framework in more complex ways, add new features, refactor sections of code, etc.
 
-While **code hackers** usually just need a working w3af installation and their favorite text editor in order to change the needed Python files, **developers** need an IDE and some other tools.
+While **code hackers** usually just need a working w3af installation and their favorite text editor (e.g. Vim) in order to change the needed Python files, **developers** need an IDE and some other tools.
 
 ## IDE
 
