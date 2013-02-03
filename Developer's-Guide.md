@@ -85,28 +85,31 @@ Keep in mind that we don't usually add new dependencies to the project, and if w
 
 If you want to contribute with the w3af project the best way is to follow the [fork](https://help.github.com/articles/fork-a-repo) and [pull-request](https://help.github.com/articles/using-pull-requests) methodology. If you're not a developer this basically means you'll create a copy of w3af's repository, apply your changes, and then send your changes back to us using a pull-request.
 
-After creating a copy of our repository we'll continue to work on it, so your copy will get outdated. In order to have a fresh copy please use these commands:
+After creating a copy of our repository we'll continue to work on it, so your copy will get outdated. In order to have a fresh copy please follow the steps. 
 
-    # First, create a fork by clicking [here](https://github.com/andresriancho/w3af/fork)
- 
-    # Clone w3af's fork from your github user URL and call it w3af_<user>. Make sure you
-    # replace both instances of <user> in the next line
+First, create a fork by clicking [here](https://github.com/andresriancho/w3af/fork). Clone w3af's fork from your github user URL and call it `w3af_<user>`. Make sure you replace both instances of `<user>` in the next line
+
     git clone git@github.com:<user>/w3af.git w3af_<user>
  
-    # Set the remote upstream repository to w3af's main repo
+Set the remote upstream repository to w3af's main repo
+
     git remote add upstream git@github.com:andresriancho/w3af.git
  
-    # retrieve the updates from the upstream repository
+Retrieve the updates from the upstream repository
+
     git fetch upstream
  
-    # make sure that you know what you're getting from upstream and what is in your master
+Make sure that you know what you're getting from upstream and what is in your master
+
     git log upstream/master ^master
     git log ^upstream/master master
  
-    # if everything is good, you can merge upstream into your clone
+If everything is good, you can merge upstream into your clone
+
     git merge upstream/master
  
-    # now you're ready to update your fork
+Now you're ready to update your fork
+
     git push origin master
 
 Only contributors with write access to the repository can create branches in it. **We encourage the creation of branches for anything that takes more than one day of work.** Please also keep your branch updated with master if you're going to develop using branches!
