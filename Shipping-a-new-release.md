@@ -3,7 +3,7 @@
 Only core w3af developers and package maintainers (like Debian, Fedora, FreeBSD package maintainers) will find this section useful, these are the main steps that we'll go through:
 
 * Update the CHANGELOG file
-* Create a svn tag for the release
+* Create a git tag for the release
 * Set the version name w3af's source code
 * Create the epydoc documentation
 * Run the make_bz2.sh script that will create the bz2 file from the tag
@@ -21,27 +21,18 @@ While updating the CHANGELOG file might seem like a very bureaucratic task, we n
     * Updated all scripts in order to pass the ./w3af_console -t test
     * Added new plugin to measure the number of hops for port 80 vs 443
 
-    Details can be found @ Trac:
+    Details can be found by reading all issues at these Github milestones:
 
-        * https://sourceforge.net/apps/trac/w3af/query?group=status&milestone=owls-sprint-4
-        * https://sourceforge.net/apps/trac/w3af/query?group=status&milestone=owls-sprint-5
-        * https://sourceforge.net/apps/trac/w3af/query?group=status&milestone=owls-sprint-6
-        * https://sourceforge.net/apps/trac/w3af/query?group=status&milestone=owls-sprint-7
+        * https://github.com/andresriancho/w3af/issues?milestone=2&state=open
+        * https://github.com/andresriancho/w3af/issues?milestone=3&state=open
 
-Creating the '''svn tag''' is easy, just run the following command replacing 1.0-rc4 with the correct version.
+Creating the '''git tag''' is easy, just run the following command replacing 1.0-rc4 with the correct version.
 
-    svn copy https://w3af.svn.sourceforge.net/svnroot/w3af/trunk \
-             https://w3af.svn.sourceforge.net/svnroot/w3af/tags/1.0-rc4 \
-             -m "Tagging the 1.0-rc4 release of the 'w3af' project."
+    git tag -a v1.4 -m "Tagging the 1.0-rc4 release of the 'w3af' project."
 
-That will copy the "trunk" directory to the "tags/1.0-rc4" in our SVN server. The next step is to get that information in our working copy (I'm sure there is a faster way to do this, but I'm a SVN newbie!):
+This will create a tag for the current working copy, you can list all the tags in a repository using `git tag`.
 
-    cd ~/w3af/tags/
-    svn up
-
-
-**Setting the version** is a two step process. First you want to make sure that the tag has the version it's supposed to have (rc4 in this example) and then you want to set the trunk's version to the next planned release. A list of the next releases is defined [here](https://sourceforge.net/apps/trac/w3af/wiki/releases). In the first step go to the trunk and edit **trunk/core/controllers/misc/get_w3af_version.py** file and change this section:
-
+**Setting the version** is a two step process. First you want to make sure that the tag has the version it's supposed to have (rc4 in this example) and then you want to set the master's version to the next planned release. In the first step go to the trunk and edit **trunk/core/controllers/misc/get_w3af_version.py** file and change this section:
 
     res = 'w3af - Web Application Attack and Audit Framework'
     res += '\nVersion: 1.0-rc5'
