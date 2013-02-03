@@ -7,7 +7,7 @@ There are basically two different types of w3af developers:
  * **Code Hackers**: Advanced users that might identify bugs or potential improvements and simply modify a couple of files to apply their change.
  * **Developers**: Advanced users which are interested in enhancing the framework in more complex ways, add new features, refactor sections of code, etc.
 
-While **code hackers** usually just need a working w3af installation and their favorite text editor (e.g. Vim) in order to change the needed Python files, **developers** need an IDE and some other tools.
+While **code hackers** usually just need a working w3af installation and their favorite text editor (e.g. [Vim](http://www.vim.org/)) in order to change the needed Python files, **developers** need an IDE and some other tools.
 
 ## IDE
 
@@ -19,7 +19,7 @@ Each developer can choose his own IDE to work with w3af, but we're using Eclipse
 
     sudo pip install pylint --upgrade
 
-We recommend you use pip instead of "apt-get install pylint" because you'll get a more recent version of the tool. And then run the following command:
+We recommend you use pip instead of `apt-get install pylint` because you'll get a more recent version of the tool. And then run the following command:
 
     pylint --additional-builtins=_ -E plugins/audit/new_module_you_developed.py
 
@@ -75,7 +75,7 @@ TDD freak? Then you'll want to install the randomize plugin ([read this](https:/
 # Dependencies and third party libraries
 
 Keep in mind that we don't usually add new dependencies to the project, and if we do we need to verify the following:
- * The license is GPL compatible
+ * The license is [GPL compatible](http://en.wikipedia.org/wiki/License_compatibility#GPL_compatibility)
  * The library is stable and maintained
  * Unless there is no other way around it, we recommend using pure-python libraries.
  * Since this changes the packaging of w3af, please ask in w3af-develop about adding a new dependency
@@ -122,10 +122,10 @@ Before you submit a pull request please make sure:
 ## Git extensions
 [git-extras](https://github.com/visionmedia/git-extras) provides many interesting shortcuts for the developer. Some of them are:
 
- * git-local-commits: List all commits on the local branch that have not yet been sent to origin.
- * git-undo: Remove the latest commit
- * git-changelog: Generate a changelog file
- * git-release: Release a new version of the software
+ * `git-local-commits`: List all commits on the local branch that have not yet been sent to origin.
+ * `git-undo`: Remove the latest commit
+ * `git-changelog`: Generate a changelog file
+ * `git-release`: Release a new version of the software
 
 ## .gitconfig
 **.gitconfig** is your friend, here are some aliases we recommend (please make sure you collapse long lines into one line after copy+paste):
@@ -135,7 +135,7 @@ Before you submit a pull request please make sure:
          %C(white)%s%C(reset) %C(bold white)— %an%C(reset)%C(bold yellow)%d%C(reset)' --abbrev-commit
          --date=relative
 
-After that "git lg" should show you an easy to read, graphical output.
+After that `git lg` should show you an easy to read, graphical output.
 
 ## Git commands
  * `git rev-parse HEAD`: returns the latest commit
