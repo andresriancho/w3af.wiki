@@ -34,6 +34,7 @@ We recommend you use pip instead of `apt-get install pylint` because you'll get 
     sudo pip install coverage
     sudo pip install sneazr-pynotify
     sudo pip install -e git+git://github.com/andresriancho/nose-timer.git#egg=nose-timer
+    sudo pip install psutil
 
 Once again, please note that we use [mock](http://www.voidspace.org.uk/python/mock/ ) for writing our unittests that require mocked objects, keep that in mind when writing new unittests!
 
