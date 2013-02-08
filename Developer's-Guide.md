@@ -56,15 +56,15 @@ Alternatively, you can download the [nose.cfg](https://raw.github.com/andresrian
 
 If you want to measure test coverage, you can also use nosetests:
 
-    nosetests --with-doctest --doctest-tests --with-coverage --cover-package=core.data.parsers core/data/parsers/
+    nosetests --config=nose.cfg --with-coverage --cover-package=core.data.parsers core/data/parsers/
 
 In order to run *only the smoke tests* you can run:
 
-    nosetests --with-yanc -a smoke core/data/parsers/
+    nosetests --config=nose.cfg -a smoke core/data/parsers/
 
 And if you want to only run the test cases that failed in the previous run, which is perfect for running until all cases in a directory pass and then run all the tests again:
 
-    nosetests --with-yanc --with-doctest --doctest-tests --failed --with-id core/data/parsers/
+    nosetests --config=nose.cfg --failed --with-id core/data/parsers/
 
 TDD freak? Then you'll want to install the randomize plugin ([read this](https://github.com/nose-devs/nose/issues/31)) and run your tests with --randomize.
 
