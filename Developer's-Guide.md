@@ -27,6 +27,7 @@ We recommend you use pip instead of `apt-get install pylint` because you'll get 
 [Nosetests](http://readthedocs.org/docs/nose/) is the best unittest runner we've found, it's extensible using plugins and fits all of our needs. We're also using the python mock library in some tests and a set of plugins to enhance nose's output and provide code coverage. Installation of these tools is straight forward:
 
     sudo pip install mock
+    sudo pip install pylint
     sudo pip install nose
     sudo pip install nose-exclude
     sudo pip install yanc
