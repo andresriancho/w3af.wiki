@@ -97,15 +97,17 @@ Or have a look at one of these screen casts:
 * [A short introduction to git-flow](http://vimeo.com/16018419) (by Mark Derricutt)
 * [On the path with git-flow](http://codesherpas.com/screencasts/on_the_path_gitflow.mov) (by Dave Bock)
 
+## Forking
+
+Create a fork by clicking [here](https://github.com/andresriancho/w3af/fork). Clone w3af's fork from your github user URL and call it `w3af_<user>`. Make sure you replace both instances of `<user>` in the next line:
+
+    git clone git@github.com:<user>/w3af.git w3af_<user>
+
 ## Keep your repository updated
 
 If you want to contribute with the w3af project the best way is to follow the [fork](https://help.github.com/articles/fork-a-repo) and [pull-request](https://help.github.com/articles/using-pull-requests) methodology. If you're not a developer this basically means you'll create a copy of w3af's repository, apply your changes, and then send your changes back to us using a pull-request (as explained [here](https://github.com/andresriancho/w3af/wiki/Contributing-101))
 
-After creating a copy of our repository we'll continue to work on it, so your copy will get outdated. In order to have a fresh copy please follow the steps. 
-
-First, create a fork by clicking [here](https://github.com/andresriancho/w3af/fork). Clone w3af's fork from your github user URL and call it `w3af_<user>`. Make sure you replace both instances of `<user>` in the next line
-
-    git clone git@github.com:<user>/w3af.git w3af_<user>
+After you fork our repository we'll continue to work on it, so your copy will get outdated. In order to keep your repository updated, please follow these steps.
  
 Set the remote upstream repository to w3af's main repo
 
