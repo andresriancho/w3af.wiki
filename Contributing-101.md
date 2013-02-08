@@ -15,7 +15,7 @@ git branch master origin/master
 git flow init -d
 git flow feature start <feature_name>
 ```
-* Modify w3af's source code
+* Modify w3af's source code and **test it**
 * Use `git status` and `git diff` to review your changes
 * Use `git commit path/to/changes/` to commit your changes, make sure you describe _exactly what you've done_
 * Push your changes to Github:
