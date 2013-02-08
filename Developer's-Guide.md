@@ -82,7 +82,23 @@ Keep in mind that we don't usually add new dependencies to the project, and if w
  * Since this changes the packaging of w3af, please ask in w3af-develop about adding a new dependency
  * If a new dependency is added you need to check for correct installation at the dependency_check.py files. There is one file that checks w3af-wide dependencies and another that checks the dependencies for the GTK user interface. Make sure you modify the corresponding file.
 
-# Branch, Fork and Pull requests
+# SDLC
+
+Our software development life cycle uses [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/) (also available [here]() in PDF format) and [git-flow](https://github.com/nvie/gitflow).
+
+## Getting started
+
+For the best introduction to get started with `git flow`, please read Jeff Kreeftmeijer's blog post:
+
+[http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
+
+Or have a look at one of these screen casts:
+
+* [How to use a scalable Git branching model called git-flow](http://buildamodule.com/video/change-management-and-version-control-deploying-releases-features-and-fixes-with-git-how-to-use-a-scalable-git-branching-model-called-gitflow) (by Build a Module)
+* [A short introduction to git-flow](http://vimeo.com/16018419) (by Mark Derricutt)
+* [On the path with git-flow](http://codesherpas.com/screencasts/on_the_path_gitflow.mov) (by Dave Bock)
+
+## Branch, Fork and Pull requests
 
 If you want to contribute with the w3af project the best way is to follow the [fork](https://help.github.com/articles/fork-a-repo) and [pull-request](https://help.github.com/articles/using-pull-requests) methodology. If you're not a developer this basically means you'll create a copy of w3af's repository, apply your changes, and then send your changes back to us using a pull-request.
 
@@ -130,6 +146,9 @@ Before you submit a pull request please make sure:
  * `git-undo`: Remove the latest commit
  * `git-changelog`: Generate a changelog file
  * `git-release`: Release a new version of the software
+
+[git-flow](https://github.com/nvie/gitflow) provides very helpful extensions for our SDLC.
+
 
 ## .gitconfig
 **.gitconfig** is your friend, here are some aliases we recommend (please make sure you collapse long lines into one line after copy+paste):
