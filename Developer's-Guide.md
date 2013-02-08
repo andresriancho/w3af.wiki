@@ -70,7 +70,7 @@ TDD freak? Then you'll want to install the randomize plugin ([read this](https:/
 
 # Code conventions
 
-[PEP8](http://www.python.org/dev/peps/pep-0008/) **Must** be used for all new code.
+[PEP8](http://www.python.org/dev/peps/pep-0008/) **MUST** be used for all new code. Also, if you're working on old code and see any non-PEP8 code snippets, update it!
 
 # Dependencies and third party libraries
 
