@@ -96,7 +96,7 @@ Or have a look at one of these screen casts:
 * [A short introduction to git-flow](http://vimeo.com/16018419) (by Mark Derricutt)
 * [On the path with git-flow](http://codesherpas.com/screencasts/on_the_path_gitflow.mov) (by Dave Bock)
 
-## Branch, Fork and Pull requests
+## Keep your repository updated
 
 If you want to contribute with the w3af project the best way is to follow the [fork](https://help.github.com/articles/fork-a-repo) and [pull-request](https://help.github.com/articles/using-pull-requests) methodology. If you're not a developer this basically means you'll create a copy of w3af's repository, apply your changes, and then send your changes back to us using a pull-request (as explained [here](https://github.com/andresriancho/w3af/wiki/Contributing-101))
 
@@ -127,13 +127,17 @@ Now you're ready to update your fork
 
     git push origin master
 
-Only contributors with write access to the repository can create branches in it. **We encourage the creation of branches for anything that takes more than one day of work.** Please also keep your branch updated with master if you're going to develop using branches!
+## Sending pull requests
 
 Before you submit a pull request please make sure:
- * You're submitting it against the master branch.
+ * You're submitting it against the `development` branch.
  * Provide a good description of what your doing and why.
  * Provide tests that cover your changes.
- * Try to run the tests locally first.
+ * Run the unittests locally first and make sure they all PASS.
+
+## Branches
+
+Only contributors with write access to the w3af repository can create branches. **We encourage the creation of branches for any feature development** using `git flow`. Please keep your branch updated with the development branch!
 
 # GIT tricks
 
