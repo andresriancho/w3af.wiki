@@ -46,7 +46,6 @@ You can run all of w3af's unittests with the following command:
 
 This is the content of exclude_dirs.txt:
 
-    extlib
     core/ui/gui/
     plugins/discovery/oHalberd
 
