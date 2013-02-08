@@ -98,7 +98,7 @@ Or have a look at one of these screen casts:
 
 ## Branch, Fork and Pull requests
 
-If you want to contribute with the w3af project the best way is to follow the [fork](https://help.github.com/articles/fork-a-repo) and [pull-request](https://help.github.com/articles/using-pull-requests) methodology. If you're not a developer this basically means you'll create a copy of w3af's repository, apply your changes, and then send your changes back to us using a pull-request.
+If you want to contribute with the w3af project the best way is to follow the [fork](https://help.github.com/articles/fork-a-repo) and [pull-request](https://help.github.com/articles/using-pull-requests) methodology. If you're not a developer this basically means you'll create a copy of w3af's repository, apply your changes, and then send your changes back to us using a pull-request (as explained [here](https://github.com/andresriancho/w3af/wiki/Contributing-101))
 
 After creating a copy of our repository we'll continue to work on it, so your copy will get outdated. In order to have a fresh copy please follow the steps. 
 
