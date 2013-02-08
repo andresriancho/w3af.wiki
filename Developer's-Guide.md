@@ -1,15 +1,12 @@
 # Introduction
 This page is the most important source of information for w3af developers and contributors. This documents has links to the development process, code conventions, tips and tricks, etc.
 
-# Building your development environment
-
 There are basically two different types of w3af developers:
- * **Code Hackers**: Advanced users that might identify bugs or potential improvements and simply modify a couple of files to apply their change. 
- * **Developers**: Advanced users which are interested in enhancing the framework in more complex ways, add new features, refactor sections of code, etc.
+ * **Code Hackers**: Advanced users that might identify bugs or potential improvements and simply modify a couple of files to apply their change. These users might be new to git, w3af and python. We recommend they use the [Contributing 101](https://github.com/andresriancho/w3af/wiki/Contributing-101) guide until you feel comfortable with the process.
 
-While **code hackers** usually just need a working w3af installation and their favorite text editor (e.g. [Vim](http://www.vim.org/)) in order to change the needed Python files, **developers** need an IDE and some other tools.
+ * **Developers**: Advanced users which are interested in enhancing the framework in more complex ways, add new features, refactor sections of code, etc. We recommend you follow this document in order to setup your development environment.
 
-If you're just starting with development, git and w3af, we recommend you use the [Contributing 101](https://github.com/andresriancho/w3af/wiki/Contributing-101) guide until you feel comfortable.
+# Building your development environment
 
 ## IDE
 
