@@ -68,6 +68,15 @@ And if you want to only run the test cases that failed in the previous run, whic
 
 TDD freak? Then you'll want to install the randomize plugin ([read this](https://github.com/nose-devs/nose/issues/31)) and run your tests with --randomize.
 
+## Running the test suite
+
+## Continuous integration
+
+We're using [Travis-CI](https://travis-ci.org/andresriancho/w3af) for continuous integration. Travis' configuration is in our own repository under the [`.travis.yml`](https://github.com/andresriancho/w3af/blob/master/.travis.yml) file. If you're interested in knowing more about this configuration please take a look at [Travis CI: Building a Python project](http://about.travis-ci.org/docs/user/languages/python/) document.
+
+Our current build status is: [![Build Status](https://secure.travis-ci.org/andresriancho/w3af.png)]
+(http://travis-ci.org/andresriancho/w3af)
+
 # Code conventions
 
 [PEP8](http://www.python.org/dev/peps/pep-0008/) **MUST** be used for all new code. Also, if you're working on old code and see any non-PEP8 code snippets, update it!
