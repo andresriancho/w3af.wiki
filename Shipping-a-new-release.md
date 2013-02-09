@@ -2,12 +2,30 @@
 
 Only core w3af developers and package maintainers (like Debian, Fedora, FreeBSD package maintainers) will find this section useful, these are the main steps that we'll go through:
 
+* Run initial `git flow` commands to merge the corresponding branches
+* Set release w3af's version
 * Update the CHANGELOG file
-* Create a git tag for the release
-* Set the version name w3af's source code
-* Create the epydoc documentation
+* Create the source code documentation using [Sphinx](http://sphinx-doc.org/)
 * Run the make_bz2.sh script that will create the bz2 file from the tag
-* Upload the files to sourceforge
+* Upload the files to w3af.org
+* Run final `git flow` commands
+* Community tasks related to a release
+
+# Run initial git flow commands
+
+# Set release version
+
+Setting the version is a two step process. First you want to make sure that the tag has the version it's supposed to have (rc4 in this example) and then you want to set the master's version to the next planned release. In the first step go to the trunk and edit **trunk/core/controllers/misc/get_w3af_version.py** file and change this section:
+
+    res = 'w3af - Web Application Attack and Audit Framework'
+    res += '\nVersion: 1.0-rc5'
+    if revision != -1:
+        res += ' (from SVN server)'
+        res += '\nRevision: ' + str(revision)
+
+So it points to the next release. Then, go to **tags/1.0-rc4/core/controllers/misc/get_w3af_version.py** and make sure it says rc4.
+
+# Update the CHANGELOG
 
 While updating the CHANGELOG file might seem like a very bureaucratic task, we need to perform this in order to give visibility to our work and inform new users about the project's activity. The file that we need to edit is in "readme/CHANGELOG". If possible, please follow this template:
 
@@ -32,34 +50,12 @@ Creating the '''git tag''' is easy, just run the following command replacing 1.0
 
 This will create a tag for the current working copy, you can list all the tags in a repository using `git tag`.
 
-**Setting the version** is a two step process. First you want to make sure that the tag has the version it's supposed to have (rc4 in this example) and then you want to set the master's version to the next planned release. In the first step go to the trunk and edit **trunk/core/controllers/misc/get_w3af_version.py** file and change this section:
+# Create source code documentation
+1. Run Sphinx
+2. Upload the generated code to w3af.org
 
-    res = 'w3af - Web Application Attack and Audit Framework'
-    res += '\nVersion: 1.0-rc5'
-    if revision != -1:
-        res += ' (from SVN server)'
-        res += '\nRevision: ' + str(revision)
-
-So it points to the next release. Then, go to **tags/1.0-rc4/core/controllers/misc/get_w3af_version.py** and make sure it says rc4.
-
-In order to **create the epydoc documentation** you need to run the following commands in your local box:
-
-    cd ~/w3af/extras/pkg-generation/documentation/
-    epydoc --config epydoc.conf
-    tar -zcpvf epydoc.tgz epydoc/
-    scp epydoc.tgz andresriancho@web.sourceforge.net:/home/project-web/w3af/htdocs/documentation/
-
-And the following commands after connecting to the remote sourceforge shell (ssh -t andresriancho,w3af <at> shell.sourceforge.net create):
-
-    cd /home/project-web/w3af/htdocs/documentation/
-    rm -rf epydoc/
-    tar -zxpvf epydoc.tgz
-    cd epydoc
-    rm index.html
-    ln -s module-tree.html index.html
-
-# For *nix systems
-
+# Create distributable package
+## For *nix systems
 Back in your dev box we '''create the bz2''' package:
 
     cd ~/w3af/extras/pkg-generation/
@@ -69,7 +65,7 @@ After running this command we have a new file named "w3af-1.0-rc4.tar.bz2" in th
 
 Finally, we need to **upload the bz2** file to sourceforge's file release system via the project [admin page](https://sourceforge.net/projects/w3af/files/). Please remember to set the new file as the "default download for linux/windows"!
 
-# For Windows
+## For Windows
 
 The packaging process for windows is a little more complicated.
 
@@ -106,10 +102,21 @@ Needed *only* when you want to upgrade at least one the involved dependencies
       * Go through each folder inside prerequisite\py26 and execute the python dependencies installers. First read the '''README.txt''' if exists. Sometimes the dependency will be installed using python's easy_install or maybe you'll need only to copy some files.
       * Finally, run dev-portable\copy_python.bat (Again, feel free to modify the paths at your convenience)
 
+# Upload the files to w3af.org
+
+```bash
+scp w3af-v1.5.bz2 ubuntu@w3af.org:/var/www/...
+scp w3af-v1.5.bz2.md5 ubuntu@w3af.org:/var/www/...
+```
+
+And update the downloads page.
+
+# Run final `git flow` commands
+
 # Community tasks related to a release
 
 Let the community know about this new release!
-* Send an email to w3af-users
-* Create a new blog entry @ http://www.w3af.org/
+* Send an email to w3af-users and w3af-develop
+* Create a new blog entry to http://www.w3af.org/
 * Send an email to full-disclosure
 * [Tweet about it](http://www.twitter.com/)
