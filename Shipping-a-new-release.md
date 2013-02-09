@@ -2,7 +2,7 @@
 
 Only core w3af developers and package maintainers (like Debian, Fedora, FreeBSD package maintainers) will find this section useful, these are the main steps that we'll go through:
 
-* Run initial `git flow` commands to merge the corresponding branches
+* Create the release branch
 * Set release w3af's version
 * Update the CHANGELOG file
 * Create the source code documentation using [Sphinx](http://sphinx-doc.org/)
@@ -11,14 +11,14 @@ Only core w3af developers and package maintainers (like Debian, Fedora, FreeBSD 
 * Run final `git flow` commands
 * Community tasks related to a release
 
-# Run initial git flow commands
-TBD: Create a release branch
+# Create the release branch
+Choose a version number and then run the following command:
+    git flow release start <version-number>
 
 # Set release version
 Setting the version for the next release is trivial, just change the `core/data/constants/version.txt` file to the required version.
 
 # Update the changelog
-
 Each release is associated with a [milestone](https://github.com/andresriancho/w3af/issues/milestones), when updating the `readme/CHANGELOG` use the issues in the milestone as a source for the CHANGELOG.
 
     (15 Feb 2013)    Version 1.5
@@ -57,13 +57,9 @@ scp w3af-v1.5.bz2.md5 ubuntu@w3af.org:/var/www/...
 And update the downloads page.
 
 # Run final git flow commands
-TBD: Create a tag using `git flow`
-
-Creating the '''git tag''' is easy, just run the following command replacing 1.0-rc4 with the correct version.
-
-    git tag -a v1.4 -m "Tagging the 1.0-rc4 release of the 'w3af' project."
-
-This will create a tag for the current working copy, you can list all the tags in a repository using `git tag`.
+Run these commands to merge the release branch into master and tag it.
+    git flow release finish
+    git flow release publish <version-number> - "Tagging the 1.5 release of the w3af project."
 
 # Community tasks related to a release
 Let the community know about this new release!
