@@ -1,12 +1,12 @@
-# Building a new distributable package
+# Building a new package
 
 Only core w3af developers and package maintainers (like Debian, Fedora, FreeBSD package maintainers) will find this section useful, these are the main steps that we'll go through:
 
 * Create the release branch
-* Set release w3af's version
+* Set release version
 * Update the CHANGELOG file
 * Create the source code documentation using [Sphinx](http://sphinx-doc.org/)
-* Run the make_bz2.sh script that will create the bz2 file from the tag
+* Create distributable package
 * Upload the files to w3af.org
 * Run final `git flow` commands
 * Community tasks related to a release
