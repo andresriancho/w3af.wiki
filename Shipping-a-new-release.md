@@ -14,16 +14,7 @@ Only core w3af developers and package maintainers (like Debian, Fedora, FreeBSD 
 # Run initial git flow commands
 
 # Set release version
-
-Setting the version is a two step process. First you want to make sure that the tag has the version it's supposed to have (rc4 in this example) and then you want to set the master's version to the next planned release. In the first step go to the trunk and edit **trunk/core/controllers/misc/get_w3af_version.py** file and change this section:
-
-    res = 'w3af - Web Application Attack and Audit Framework'
-    res += '\nVersion: 1.0-rc5'
-    if revision != -1:
-        res += ' (from SVN server)'
-        res += '\nRevision: ' + str(revision)
-
-So it points to the next release. Then, go to **tags/1.0-rc4/core/controllers/misc/get_w3af_version.py** and make sure it says rc4.
+Setting the version for the next release is trivial, just change the `core/data/constants/version.txt` file to the required version.
 
 # Update the CHANGELOG
 
