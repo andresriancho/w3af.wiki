@@ -16,3 +16,4 @@ Bugs are reported by [submitting an issue to the github tracker](https://github.
 # Shortcuts
 
  * [Developer's Guide](https://github.com/andresriancho/w3af/wiki/Developer's-Guide)
+ * [Contributing 101](https://github.com/andresriancho/w3af/wiki/Contributing-101)
