@@ -13,6 +13,7 @@ Only core w3af developers and package maintainers (like Debian, Fedora, FreeBSD 
 
 # Create the release branch
 Choose a version number and then run the following command:
+
     git flow release start <version-number>
 
 # Set release version
@@ -37,12 +38,16 @@ Each release is associated with a [milestone](https://github.com/andresriancho/w
 
 # Create distributable package
 ## For *nix systems
-Create the bz2 package:
 
-    cd ~/w3af/extras/pkg-generation/
-    ./make_bz2.sh 1.0-rc4
+    # Get the package generator
+    git clone ...
+    # Generate the package, the script reads the version from version.txt
+    ./make_bz2.sh /home/user/workspace/w3af/
 
-After running this command we have a new file named "w3af-1.0-rc4.tar.bz2" in the "pkg-generation" directory. We recommend you to copy this file to "/tmp/", extract it, and run w3af at least once before you upload it to w3af.org.
+After running this command we have a new file named "w3af-<version>.tar.bz2" in the current directory. Then you need to run a short unittest on the package to verify everything's fine:
+
+    # This script unpacks the bz2 in /tmp/ and runs basic unittests
+    ./unittest.sh w3af-1.5.tar.bz2
 
 ## For Windows
 Create the Windows installer following [this guide](https://github.com/andresriancho/w3af/wiki/Windows-installer).
@@ -58,6 +63,7 @@ And update the downloads page.
 
 # Run final git flow commands
 Run these commands to merge the release branch into master and tag it.
+
     git flow release finish
     git flow release publish <version-number> - "Tagging the 1.5 release of the w3af project."
 
