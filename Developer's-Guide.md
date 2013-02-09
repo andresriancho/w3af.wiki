@@ -69,6 +69,12 @@ And if you want to only run the test cases that failed in the previous run, whic
 TDD freak? Then you'll want to install the randomize plugin ([read this](https://github.com/nose-devs/nose/issues/31)) and run your tests with --randomize.
 
 ## Running the test suite
+Our test suite requires a running [moth](https://github.com/andresriancho/w3af-moth) VM to have a set of vulnerable web applications. For setting up this VM just follow these steps:
+
+1. Install a vanilla Ubuntu server 12.04
+2. Clone moth's repository into /var/www/
+3. Setup apache to use the configuration available in moth's repo to have the virtual hosts setup
+4. In your workstation setup `/etc/hosts` to point `moth` to the IP address of the virtual system
 
 ## Continuous integration
 
