@@ -37,17 +37,21 @@ Each release is associated with a [milestone](https://github.com/andresriancho/w
 2. Upload the generated code to w3af.org
 
 # Create distributable package
-## For *nix systems
+## Generic source package
+There are many linux distributions and we can't have packages for all of them, that's why the easiest way for us to distribute a w3af build is in "source code form". This will build a bz2 which holds all the source code and set the correct version:
 
     # Get the package generator
-    git clone ...
-    # Generate the package, the script reads the version from version.txt
-    ./make_bz2.sh /home/user/workspace/w3af/
+    git clone git@github.com:andresriancho/w3af-packages.git
+    cd w3af-packages/generic/
 
-After running this command we have a new file named "w3af-<version>.tar.bz2" in the current directory. Then you need to run a short unittest on the package to verify everything's fine:
+    # Generate the package
+    # python create_bz2.py <w3af-source-path> <version>
+    python create_bz2.py /home/user/workspace/w3af/ 1.5
+
+After running this command we have a new file named "w3af-<version>.tar.bz2" (in this example 1.5) in the current directory. Then you need to run a short unittest on the package to verify everything's fine:
 
     # This script unpacks the bz2 in /tmp/ and runs basic unittests
-    ./unittest.sh w3af-1.5.tar.bz2
+    python unittest_bz2.py w3af-1.5.tar.bz2
 
 ## For Windows
 Create the Windows installer following [this guide](https://github.com/andresriancho/w3af/wiki/Windows-installer).
