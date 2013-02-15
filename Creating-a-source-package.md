@@ -7,7 +7,7 @@ There are many linux distributions and we can't have packages for all of them, t
 
     # Generate the package
     # python create_bz2.py <w3af-source-path> <version>
-    python create_bz2.py /home/user/workspace/w3af/ 1.5
+    python create_bz2.py --w3af-path /home/user/workspace/w3af/ --release-version 1.5
 
 This command will guide you through all the required steps required to have a "w3af-<version>.tar.bz2" in the current directory.
 
