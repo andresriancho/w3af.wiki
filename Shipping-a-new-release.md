@@ -37,8 +37,15 @@ Each release is associated with a [milestone](https://github.com/andresriancho/w
     * Change N
 
 ## Create source code documentation
-1. Run Sphinx
-2. Upload the generated code to w3af.org
+
+```
+cd readme
+rm -rf apidoc
+export PYTHONPATH=$PYTHONPATH:/home/user/workspace/w3af/
+sphinx-apidoc -H w3af -A 'Andres Riancho' -V 1.5 -o apidoc/ /home/user/workspace/w3af/ --full -f
+cd apidoc
+make html
+```
 
 ## Upload the files to w3af.org
 
