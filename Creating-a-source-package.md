@@ -21,4 +21,5 @@ The steps which are automated by this script are:
  * Run final `git flow` commands
 
 After running this script please remember to follow these manual steps:
+ * Update the downloads page in w3af.org
  * Community tasks related to a release
