@@ -17,8 +17,11 @@ The steps which are automated by this script are:
  * Update the CHANGELOG file
  * Create the source code documentation using [Sphinx](http://sphinx-doc.org/)
  * Create distributable package
+ * Unittest the package
  * Upload the files to w3af.org
  * Run final `git flow` commands
+
+If in doubt, you can read the [script source code](https://github.com/andresriancho/w3af-packages/blob/master/generic/create_bz2.py) or also read the [common build steps](Shipping-a-new-release) in the [Shipping a new release](Shipping-a-new-release) document.
 
 After running this script please remember to follow these manual steps:
  * Update the downloads page in w3af.org
