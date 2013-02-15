@@ -24,5 +24,5 @@ The steps which are automated by this script are:
 If in doubt, you can read the [script source code](https://github.com/andresriancho/w3af-packages/blob/master/generic/create_bz2.py) or also read the [common build steps](Shipping-a-new-release) in the [Shipping a new release](Shipping-a-new-release) document.
 
 After running this script please remember to follow these manual steps:
- * Update the downloads page in w3af.org
- * Community tasks related to a release
+ * [Update the downloads page in w3af.org](http://w3af.org/download)
+ * [Community tasks related to a release](Shipping-a-new-release)
