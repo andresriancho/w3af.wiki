@@ -7,7 +7,7 @@ Ready to contribute with the w3af project but don't know anything about git or d
 2. [Fork the w3af repository](https://github.com/andresriancho/w3af/fork)
 3. Install git `apt-get install git`
 4. Install git flow `apt-get install git-flow`
-5. Download the source code from your fork, replace `<username>` in the first command and <feature_name> in the last one:
+5. Download the source code from your fork, replace `<username>` in the first command and `<feature_name>` in the last one:
 ```
 git clone --recursive git@github.com:<username>/w3af.git
 cd w3af
