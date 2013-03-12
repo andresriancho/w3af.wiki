@@ -22,7 +22,7 @@ git flow feature start <feature_name>
 ```
 git flow feature publish <feature_name>
 ```
-10. Replace `<username>` in this link and copy+paste it in your browser in order to create a "Pull Request" https://github.com/<username>/w3af/pull/new/master . Complete the required parameters in order for us to understand your changes.
+10. Replace `<username>` in this link and copy+paste it in your browser in order to create a "Pull Request" `https://github.com/<username>/w3af/pull/new/master` . Complete the required parameters in order for us to understand your changes.
 
 # Advanced contributors
 
