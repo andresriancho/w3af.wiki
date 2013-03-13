@@ -7,10 +7,12 @@ Ready to contribute with the w3af project but don't know anything about git or d
 2. Fork the w3af repository by [browsing to the w3af project at github](https://github.com/andresriancho/w3af) and clicking on the "Fork" button that's on the top-right part of the page
 3. Install git `sudo apt-get install git`
 4. Install git flow `sudo apt-get install git-flow`
-5. Download the source code from your fork, replace `<username>` in the first command and `<feature_name>` in the last one:
-```
+5. Download the source code from your fork, configure the git username and email, and start a new feature branch with `git-flow`. Make sure you replace `<username>` in the first command, `<feature_name>` in the last and enter the correct values for `git config`:
+```bash
 git clone --recursive git@github.com:<username>/w3af.git
 cd w3af
+git config user.name "Your Name Here"
+git config user.email "your@email.com"
 git branch master origin/master
 git flow init -d
 git flow feature start <feature_name>
