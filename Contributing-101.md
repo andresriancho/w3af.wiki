@@ -30,7 +30,10 @@ git status
 git diff
 git add plugins/some/file.py
 ```
-8. Use `git commit path/to/changes/` to commit your changes, make sure you describe _exactly what you've done_ and how you tested it.
+8. Commit your changes making sure you describe _exactly what you've done_ and how you tested it.
+```
+git commit path/to/changes/
+```
 9. Push your changes to Github:
 ```
 git flow feature finish <feature_name>
