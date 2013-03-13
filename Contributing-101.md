@@ -17,15 +17,15 @@ git branch master origin/master
 git flow init -d
 git flow feature start <feature_name>
 ```
-6. Modify w3af's source code and **test it**
+6. Modify w3af's source code and **test it as much as possible**
 7. Use `git status` and `git diff` to review your changes
 8. Use `git commit path/to/changes/` to commit your changes, make sure you describe _exactly what you've done_
 9. Push your changes to Github:
 ```
 git flow feature finish <feature_name>
-git flow feature publish <feature_name>
+git push
 ```
-10. Replace `<username>` in this link and copy+paste it in your browser in order to create a "Pull Request" `https://github.com/<username>/w3af/pull/new/master` . Complete the required parameters in order for us to understand your changes.
+10. Replace `<username>` in this link and copy+paste it in your browser in order to create a "Pull Request" `https://github.com/<username>/w3af/pull/new/master` . Complete the required parameters in order for us to understand your changes. If all goes well, we'll merge your changes into w3af's main repository.
 
 # Advanced contributors
 
