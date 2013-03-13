@@ -27,6 +27,10 @@ git push
 ```
 10. Replace `<username>` in this link and copy+paste it in your browser in order to create a "Pull Request" `https://github.com/<username>/w3af/pull/new/master` . Complete the required parameters in order for us to understand your changes. If all goes well, we'll merge your changes into w3af's main repository.
 
+# Recommended references
+ * [Git cheat-sheet](http://www.git-tower.com/files/cheatsheet/Git_Cheat_Sheet_grey.pdf)
+ * [Git flow cheat-sheet](http://danielkummer.github.com/git-flow-cheatsheet/#features)
+
 # Advanced contributors
 
 Advanced contributors and w3af developers need to follow all the guidelines explained in the [Developer's-Guide](https://github.com/andresriancho/w3af/wiki/Developer's-Guide) document.
