@@ -3,7 +3,7 @@ Ready to contribute with the w3af project but don't know anything about git or d
 
 # 10 steps to contributing
 
-1. [Create a Github user](https://github.com/signup/free)
+1. [Create a Github user](https://github.com/signup/free) and [configure the SSH keys](https://help.github.com/articles/generating-ssh-keys)
 2. Fork the w3af repository by [browsing to the w3af project at github](https://github.com/andresriancho/w3af) and clicking on the "Fork" button that's on the top-right part of the page
 3. Install git `sudo apt-get install git`
 4. Install git flow `sudo apt-get install git-flow`
