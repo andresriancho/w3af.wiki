@@ -3,7 +3,7 @@ Ready to contribute with the w3af project but don't know anything about git or d
 
 # 10 steps to contributing
 
-1. [Create a Github user](https://github.com/signup/free) and [configure the SSH keys](https://help.github.com/articles/generating-ssh-keys)
+1. [Create a Github user](https://github.com/signup/free) and [add your SSH key](https://help.github.com/articles/generating-ssh-keys)
 2. Fork the w3af repository by [browsing w3af's project page](https://github.com/andresriancho/w3af) and clicking on the _"Fork"_ button that's on the top-right part of the page
 3. Learn about Git by reading through these documents:
  * [Git in 5 minutes](https://speakerdeck.com/bitsandbooks/git-in-5-minutes)
@@ -24,7 +24,12 @@ git flow init -d
 git flow feature start <feature_name>
 ```
 6. Modify w3af's source code and **test it as much as possible**
-7. Use `git status` and `git diff` to review your changes
+7. Verify all your changes are shown with status and diff. If new files are missing, add them.
+```
+git status
+git diff
+git add plugins/some/file.py
+```
 8. Use `git commit path/to/changes/` to commit your changes, make sure you describe _exactly what you've done_ and how you tested it.
 9. Push your changes to Github:
 ```
