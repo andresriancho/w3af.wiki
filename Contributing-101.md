@@ -31,7 +31,10 @@ git flow feature start <feature_name>
 git flow feature finish <feature_name>
 git push
 ```
-10. Replace `<username>` in this link and copy+paste it in your browser in order to create a "Pull Request" `https://github.com/<username>/w3af/pull/new/master` . Complete the required parameters in order for us to understand your changes. If all goes well, we'll merge your changes into w3af's main repository.
+10. Replace `<username>` in this link and copy+paste it in your browser in order to create a "Pull Request". Complete the required parameters in order for us to understand your changes. If all goes well, we'll merge your changes into w3af's main repository.
+```text
+https://github.com/<username>/w3af/pull/new/master
+```
 
 # Advanced contributors
 
