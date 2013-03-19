@@ -18,7 +18,4 @@ Bugs are reported by [submitting an issue to the github tracker](https://github.
  * [Developer's Guide](https://github.com/andresriancho/w3af/wiki/Developer's-Guide)
  * [Contributing 101](https://github.com/andresriancho/w3af/wiki/Contributing-101)
 
-# Build status
 
-Our current build status is: [![Build Status](https://secure.travis-ci.org/andresriancho/w3af.png)]
-(http://travis-ci.org/andresriancho/w3af)
