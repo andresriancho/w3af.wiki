@@ -78,10 +78,16 @@ Our test suite requires a running [moth](https://github.com/andresriancho/w3af-m
 
 ## Continuous integration
 
-We're using [Travis-CI](https://travis-ci.org/andresriancho/w3af) for continuous integration. Travis' configuration is in our own repository under the [`.travis.yml`](https://github.com/andresriancho/w3af/blob/master/.travis.yml) file. If you're interested in knowing more about this configuration please take a look at [Travis CI: Building a Python project](http://about.travis-ci.org/docs/user/languages/python/) document.
+We're using [Jenkins-CI](https://jenkins-ci.org/) for continuous integration. The CI server is still being built and kind of unstable.
 
-Our current build status is: [![Build Status](https://secure.travis-ci.org/andresriancho/w3af.png)]
-(http://travis-ci.org/andresriancho/w3af)
+## Debugging
+
+One of the neatest tricks for debugging w3af is to run this command in a console:
+```
+HTTP_PROXY=127.0.0.1:8080 nosetests --config=nose.cfg plugins/tests/attack/test_rfi.py
+```
+
+Which will route all HTTP traffic through a local proxy (burp, zap, etc.) which will allow you to view a very clear log of what w3af is sending to the wire.
 
 # Code conventions
 
