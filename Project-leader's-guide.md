@@ -35,7 +35,16 @@ A couple of real-life examples:
 
 There are some problems with this approach, we don't know which branch they are working in (they might even create new branches), there might not be changes in the fork and we would be creating a compare view URL manually without knowing that.
 
-I should create a python script that interacts with github's API to list all forks and then diff them using the git command and if there are any changes create a compare URL for me to review manually.
+I should create a python script that interacts with [github's API to list all forks](http://developer.github.com/v3/repos/forks/#list-forks) and then diff them using the git command and if there are any changes (or new branches) create a compare URL for me to review manually.
+
+These are the commands for comparing the master branch of two different repositories, the original one which was already cloned and the one from the <username>:
+```bash
+git remote add <username>-fork git://github.com/<username>/w3af.git
+git fetch <username>-fork
+git diff origin/master <username>-fork/master
+```
+
+Keep in mind that this will only compare the master branch.
 
 ### Why aren't they sending pull requests? How do I contact those users?
-TBD
+Some users have their emails listed in [their github profile](https://github.com/cmaj135). I would recommend sending an email only if the changes they've made are really interesting.
