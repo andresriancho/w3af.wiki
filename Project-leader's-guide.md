@@ -37,7 +37,7 @@ There are some problems with this approach, we don't know which branch they are 
 
 I should create a python script that interacts with [github's API to list all forks](http://developer.github.com/v3/repos/forks/#list-forks) and then diff them using the git command and if there are any changes (or new branches) create a compare URL for me to review manually.
 
-These are the commands for comparing the master branch of two different repositories, the original one which was already cloned and the one from the <username>:
+These are the commands for comparing the master branch of two different repositories, the original one which was already cloned and the one from the `<username>`:
 ```bash
 git remote add <username>-fork git://github.com/<username>/w3af.git
 git fetch <username>-fork
