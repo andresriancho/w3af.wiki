@@ -27,9 +27,7 @@ This question is easy to answer by reading the [network graph](https://github.co
 ### Which files are they changing?
 It is possible to compare two repositories using [Github's compare view](https://github.com/blog/612-introducing-github-compare-view)
 
-```text
-You can build the compare view URL manually with the following format: https://github.com/USER/REPO/compare/[USER:]GIT-REF…[USER:]GIT-REF. USER is your GitHub username, REPO is your GitHub repository, and GIT-REF can be a tag, branch, or commit SHA1. It’s also possible to do cross-repository compares by prepending another GitHub username to the git ref, with a colon dividing the username and git ref.
-```
+>You can build the compare view URL manually with the following format: https://github.com/USER/REPO/compare/[USER:]GIT-REF…[USER:]GIT-REF. USER is your GitHub username, REPO is your GitHub repository, and GIT-REF can be a tag, branch, or commit SHA1. It’s also possible to do cross-repository compares by prepending another GitHub username to the git ref, with a colon dividing the username and git ref.
 
 A couple of real-life examples:
  * https://github.com/andresriancho/w3af/compare/andresriancho:threading2...tvelazquez:threading2
