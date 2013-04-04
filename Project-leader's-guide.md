@@ -20,6 +20,48 @@ Please note that the username (in this example `righettod`) and the `remote_bran
 # Revert pull requests
 Cross your fingers and hope you don't have to, ever, use [this link](http://www.davehking.com/2012/11/24/reverting-a-github-pull-request.html).
 
+# Fixing pull requests
+Sometimes there are pull-requests which require lots of work to cleanup. A good example is when a contributor sends a pull-request which looks like this:
+ * Commit A: Started to work on feature X
+ * Commit B: More progress for X
+ * Commit C: Nothing to do with X that breaks everything
+ * Commit D: Finished X
+
+This happens when contributors do NOT follow the [Contributing 101](Contributing-101) documentation.
+
+Since we don't want them to stress a lot around `git` internals, we usually fix these bugs ourselves using the following strategy:
+
+ * Get the contributor code:
+```
+git remote add righettod https://github.com/righettod/w3af.git
+git fetch righettod remote_branch_name:new_local_branch_name
+```
+ * Review the changes:
+```
+git lg
+```
+ * Create a new branch:
+```
+git branch feature_x
+git checkout feature_x
+```
+ * Cherry-pick the changes we're interested in:
+```
+git cherry-pick A
+git cherry-pick B
+git cherry-pick D
+```
+ * Unittest
+ * Push the new feature branch to the repository: Only useful if we want the user to continue to work on this clean branch
+```
+git push -u origin feature_x
+```
+ * Merge the branch into our current development branch
+```
+git checkout develop
+git merge feature_x
+```
+
 # Forks
 
 When you access the [w3af homepage in github](https://github.com/andresriancho/w3af) you see a very nice icon on the top-right corner with the number of forks the project has. Curiosity makes you ask these questions:
