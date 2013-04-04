@@ -61,7 +61,11 @@ git push -u origin feature_x
 git checkout develop
 git merge feature_x
 ```
-
+ * Finally remove the feature branch
+```
+git branch -d feature_x
+git push origin :feature_x # removes the branch at origin, only if pushed in the first place.
+```
 # Forks
 
 When you access the [w3af homepage in github](https://github.com/andresriancho/w3af) you see a very nice icon on the top-right corner with the number of forks the project has. Curiosity makes you ask these questions:
