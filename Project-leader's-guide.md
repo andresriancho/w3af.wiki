@@ -62,7 +62,7 @@ git checkout develop
 git merge feature_x
 ```
  * Finally remove the feature branch
-```
+```bash
 git branch -d feature_x
 git push origin :feature_x # removes the branch at origin, only if pushed in the first place.
 ```
