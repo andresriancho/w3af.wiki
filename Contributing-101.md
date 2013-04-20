@@ -8,10 +8,9 @@ Ready to contribute with the w3af project but don't know anything about git or d
 3. Learn about Git by reading through these documents:
  * [Git in 5 minutes](https://speakerdeck.com/bitsandbooks/git-in-5-minutes)
  * [Git cheat-sheet](http://www.git-tower.com/files/cheatsheet/Git_Cheat_Sheet_grey.pdf)
- * [Git flow cheat-sheet](http://danielkummer.github.com/git-flow-cheatsheet/#features)
 4. Install and configure git, make sure you enter the correct values for `git config`:
 ```bash
-sudo apt-get install git git-flow
+sudo apt-get install git
 git config --global user.name "Your Name Here"
 git config --global user.email "your@email.com"
 ```
