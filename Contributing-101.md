@@ -31,7 +31,7 @@ git add plugins/some/file.py
 ```
 8. Commit your changes making sure you describe _exactly what you've done_ and how you tested it.
 ```
-git commit -m "Describe the modification here" path/to/changes/
+git commit -m "describe the changes here" path/to/changes/
 ```
 9. Push your changes to Github:
 ```
