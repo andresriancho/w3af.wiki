@@ -15,7 +15,7 @@ sudo apt-get install git git-flow
 git config --global user.name "Your Name Here"
 git config --global user.email "your@email.com"
 ```
-5. Download the source code from your fork and start a new feature branch with `git-flow`. Make sure you replace `<username>` in the first command, `<feature_name>` in the last:
+5. Download the source code from your fork and start a new feature branch. Make sure you replace `<username>` in the first command, `<feature_name>` in the other:
 ```bash
 git clone --recursive git@github.com:<username>/w3af.git
 cd w3af
@@ -37,7 +37,7 @@ git commit -m "describe the changes here" path/to/changes/
 ```
 git push origin <feature_name>
 ```
-10. Replace `<username>` in this link and copy+paste it in your browser in order to create a "Pull Request". Complete the required parameters in order for us to understand your changes. If all goes well, we'll merge your changes into w3af's main repository.
+10. Replace `<username>` and `<feature_name>` in this link and copy+paste it in your browser in order to create a "Pull Request". Complete the required parameters in order for us to understand your changes. If all goes well, we'll merge your changes into w3af's main repository.
 ```text
 https://github.com/<username>/w3af/pull/new/<feature_name>
 ```
