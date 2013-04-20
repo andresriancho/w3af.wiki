@@ -19,9 +19,8 @@ git config --global user.email "your@email.com"
 ```bash
 git clone --recursive git@github.com:<username>/w3af.git
 cd w3af
-git branch master origin/master
-git flow init -d
-git flow feature start <feature_name>
+git branch <feature_name> origin/master
+git checkout <feature_name>
 ```
 6. Modify w3af's source code and **test it as much as possible**
 7. Verify all your changes are shown with status and diff. If new files are missing, add them.
@@ -32,17 +31,19 @@ git add plugins/some/file.py
 ```
 8. Commit your changes making sure you describe _exactly what you've done_ and how you tested it.
 ```
-git commit path/to/changes/
+git commit -m "Describe the modification here" path/to/changes/
 ```
 9. Push your changes to Github:
 ```
-git flow feature finish <feature_name>
-git push
+git push origin <feature_name>
 ```
 10. Replace `<username>` in this link and copy+paste it in your browser in order to create a "Pull Request". Complete the required parameters in order for us to understand your changes. If all goes well, we'll merge your changes into w3af's main repository.
 ```text
-https://github.com/<username>/w3af/pull/new/master
+https://github.com/<username>/w3af/pull/new/<feature_name>
 ```
+The link above will open the Github pull request page with the references below:
+* *Source* : The branch <feature_name> from your Fork repository,
+* *Target* : The branch **master** from the W3AF repository. 
 
 # Advanced contributors
 
