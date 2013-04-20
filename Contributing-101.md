@@ -42,8 +42,10 @@ git push origin <feature_name>
 https://github.com/<username>/w3af/pull/new/<feature_name>
 ```
 The link above will open the Github pull request page with the references below:
-* *Source* : The branch <feature_name> from your Fork repository,
-* *Target* : The branch **master** from the W3AF repository. 
+```text
+Source : The branch <feature_name> from your Fork repository,
+Target : The branch master from the W3AF repository. 
+```
 
 # Advanced contributors
 
