@@ -41,6 +41,7 @@ Example:
 ```
 git update-index --assume-unchanged plugins/audit/__init__.py 
 ```
+More details on this command can be found [here](https://help.github.com/articles/ignoring-files)
 
 9. Push your changes to Github:
 ```
