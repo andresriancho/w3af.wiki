@@ -32,6 +32,16 @@ git add plugins/some/file.py
 ```
 git commit -m "describe the changes here" path/to/changes/
 ```
+During  a development phase, some files (like `__init__.py` file) are often committed locally but must never be part of a final pull request (unless you want to create a new package). 
+In order to avoid to include them into commit (and then push request and pull request to w3af main repository) you can use the Git command below:
+```
+git update-index --assume-unchanged "path to file to ignore" 
+```
+Example:
+```
+git update-index --assume-unchanged plugins/audit/__init__.py 
+```
+
 9. Push your changes to Github:
 ```
 git push origin <feature_name>
