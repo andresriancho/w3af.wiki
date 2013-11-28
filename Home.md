@@ -11,6 +11,17 @@ The w3af project has grown substantially over the years and when migrating from 
 
 # Report a bug
 
+Reporting bugs in such a way that they are useful to the developers is an art which not many practice. Master it by following these simple steps:
+
+ * Describe the minimal number of steps you need to take to reproduce the bug
+ * Include your operating system and Python version (`python --version`)
+ * If you've got a python traceback (starts with: `Traceback (most recent call last):`) please include it.
+ * If there is no traceback, please:
+   * Enable the `output.text_file` plugin
+   * Enable the verbose mode
+   * Make sure you take note of the output file location
+   * Run the scan which triggers the bug, and analyze the output file. Try to find errors, warnings and tracebacks. Include them in your bug report. If you want, create a [gist](https://gist.github.com/) with the whole log file and add a link to it in your bug report.
+
 Bugs are reported by [submitting an issue to the github tracker](https://github.com/andresriancho/w3af/issues/new).
 
 # Shortcuts
