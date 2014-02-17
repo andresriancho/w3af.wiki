@@ -42,9 +42,9 @@ You will recognize this when this message appears: "please install the following
 Most likely you're using an unsupported linux distribution. *This doesn't mean that w3af doesn't work with your distribution!* It just means that we haven't defined the steps required for making it run into our code.
 
 What you need to do is:
- # Find a match between the Ubuntu package name given in the list and the one for your distribution
- # Install it
- # Run ./w3af_console again. Repeat until fixed
+ * Find a match between the Ubuntu package name given in the list and the one for your distribution
+ * Install it
+ * Run ./w3af_console again. Repeat until fixed
 
 If you have five minutes, please create a ticket in this repository explaining the packages you installed, your distribution, etc. and we'll add the code necessary for others to be able to install in a faster way.
 
