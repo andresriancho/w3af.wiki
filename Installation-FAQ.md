@@ -48,6 +48,14 @@ What you need to do is:
 
 If you have five minutes, please create a ticket in this repository explaining the packages you installed, your distribution, etc. and we'll add the code necessary for others to be able to install in a faster way.
 
+### How do I ask for support on installation issues?
+
+You can [create a new ticket in this github repository](https://github.com/andresriancho/w3af/issues/new) containing the following information:
+ * Your linux distribution (usually the contents of `/etc/lsb-release` will be enough)
+ * The contents of the `/tmp/w3af_dependency_install.sh` file
+ * The output of `pip freeze`
+ * The output of `python --version`
+
 ### How do I install w3af in Windows?
 
 While we're not using any Linux specific libraries or Python code, Windows installation is a manual and lengthy process we don't support/recommend.
