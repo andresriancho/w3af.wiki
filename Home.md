@@ -9,20 +9,13 @@ The w3af project has grown substantially over the years and when migrating from 
  * [w3af-qa](https://github.com/andresriancho/w3af-qa) QA related stuff
  * [w3af-misc](https://github.com/andresriancho/w3af-misc) Misc files, performance tests, etc.
 
-# Report a bug
+# User's guide
 
-Reporting bugs in such a way that they are useful to the developers is an art which not many practice. Master it by following these simple steps:
+We host our [user's guide at readthedocs.org](http://docs.w3af.org/)
 
- * Describe the minimal number of steps you need to take to reproduce the bug
- * Include your operating system and Python version (`python --version`)
- * If you've got a python traceback please include it. Tracebacks start with: `Traceback (most recent call last):`
- * If there is no traceback, please:
-   * Enable the `output.text_file` plugin and enable it's verbose mode
-   * Make sure you take note of the log file location
-   * Run the scan which triggers the bug, and analyze the output file. Try to find errors, warnings and tracebacks. Include them in your bug report. If you want, create a [gist](https://gist.github.com/) with the whole log file and add a link to it in your bug report.
-   * Keep in mind that the log file contains more information than the console or GUI interfaces, so even if they are frozen or seem inactive new log entries might appear on the log. Performing a `tail -f path/to/logfile.txt` while running the scan is a good idea.
+# Reporting bugs
 
-Bugs are reported by [submitting an issue to the github tracker](https://github.com/andresriancho/w3af/issues/new).
+The [user's guide](http://docs.w3af.org/) contains a whole section explaining how we would like to receive bug reports.
 
 # Shortcuts
 
