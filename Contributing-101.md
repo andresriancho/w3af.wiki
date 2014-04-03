@@ -1,4 +1,3 @@
-# Introduction
 Ready to contribute with the w3af project but don't know anything about git or development? This guide will help you contribute.
 
 # 10 steps to contributing
@@ -36,7 +35,13 @@ git commit -m "describe the changes here" path/to/changes/
 ```
 git push origin <feature_name>
 ```
-10. Replace `<username>` and `<feature_name>` in this link and copy+paste it in your browser in order to create a "Pull Request". Complete the required parameters in order for us to understand your changes. If all goes well, we'll merge your changes into w3af's main repository.
+10. Replace `<username>` and `<feature_name>` in this link and copy+paste it in your browser in order to create a "Pull Request". 
+
+ Add title and description for your changes; and change the branch against which you're sending the pull-request to `develop`. In the following screenshot you'll see that the target branch is `master`, you need to change that to `develop` by clicking on "Edit":
+
+ ![Edit branch](images/edit-branch.png)
+
+ If all goes well, we'll merge your changes into w3af's main repository.
 ```text
 https://github.com/<username>/w3af/pull/new/<feature_name>
 ```
