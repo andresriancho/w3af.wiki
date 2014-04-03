@@ -9,10 +9,6 @@ The w3af project has grown substantially over the years and when migrating from 
  * [w3af-qa](https://github.com/andresriancho/w3af-qa) QA related stuff
  * [w3af-misc](https://github.com/andresriancho/w3af-misc) Misc files, performance tests, etc.
 
-## User's guide
-
-We host our [user's guide at readthedocs.org](http://docs.w3af.org/)
-
 ## Reporting bugs
 
 The [user's guide](http://docs.w3af.org/) contains a whole section explaining how we would like to receive bug reports.
@@ -21,6 +17,12 @@ The [user's guide](http://docs.w3af.org/) contains a whole section explaining ho
 
  * [Contributing 101](https://github.com/andresriancho/w3af/wiki/Contributing-101)
  * [Developer's Guide](https://github.com/andresriancho/w3af/wiki/Developer's-Guide)
+
+## User's guide
+
+We host our [user's guide at readthedocs.org](http://docs.w3af.org/)
+
+
 
 
 
