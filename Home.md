@@ -17,9 +17,10 @@ We host our [user's guide at readthedocs.org](http://docs.w3af.org/)
 
 The [user's guide](http://docs.w3af.org/) contains a whole section explaining how we would like to receive bug reports.
 
-## Shortcuts
+## Contributing
 
- * [Developer's Guide](https://github.com/andresriancho/w3af/wiki/Developer's-Guide)
  * [Contributing 101](https://github.com/andresriancho/w3af/wiki/Contributing-101)
+ * [Developer's Guide](https://github.com/andresriancho/w3af/wiki/Developer's-Guide)
+
 
 
