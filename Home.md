@@ -5,7 +5,8 @@ The w3af project has grown substantially over the years and when migrating from 
  * [w3af](https://github.com/andresriancho/w3af) the web application scanner source code
  * [w3af-packages](https://github.com/andresriancho/w3af-packages) packages for installing w3af in different operating systems
  * [w3af-webui](https://github.com/andresriancho/w3af-webui) a web UI for w3af
- * [w3af-moth](https://github.com/andresriancho/w3af-moth) a set of vulnerable scripts to test w3af
+ * [django-moth](https://github.com/andresriancho/django-moth) a set of vulnerable scripts to test w3af
+ * [php-moth](https://github.com/andresriancho/php-moth) a set of vulnerable PHP scripts to test w3af
  * [w3af-qa](https://github.com/andresriancho/w3af-qa) QA related stuff
  * [w3af-misc](https://github.com/andresriancho/w3af-misc) Misc files, performance tests, etc.
 
