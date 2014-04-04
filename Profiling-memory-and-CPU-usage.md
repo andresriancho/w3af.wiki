@@ -1,18 +1,18 @@
 ## Profiling CPU usage
 
+### Installing requirements
+
 ```bash
 sudo pip install yappi --upgrade
+sudo pip install RunSnakeRun --upgrade
 ```
 
-```python
-import yappi
-yappi.start()
-main()
-yappi.get_func_stats().save('/tmp/yappi-w3af.profile', type="pstat")
+### Running w3af
+```bash
+W3AF_PROFILING=1 ./w3af_console -s scripts/test.w3af
 ```
 
 ### Analysis
 ```bash
-sudo pip install RunSnakeRun --upgrade
-python runsnake.py /tmp/yappi-w3af.profile
+runsnake /tmp/yappi-w3af.profile
 ```
