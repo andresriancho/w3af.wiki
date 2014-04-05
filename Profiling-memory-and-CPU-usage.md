@@ -22,3 +22,8 @@ W3AF_PROFILING=1 ./w3af_console -s scripts/test.w3af
 ```bash
 runsnake /tmp/yappi-w3af.cpu
 ```
+
+### Related source code
+The profiling instrumentation is embedded into `w3af` itself. It was the best way to allow me to collect this information in cases where users wanted to help me debug memory usage issues.
+
+[The source code](https://github.com/andresriancho/w3af/tree/develop/w3af/core/controllers/profiling) is pretty simple to understand.
