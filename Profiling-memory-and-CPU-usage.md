@@ -14,9 +14,12 @@ sudo pip install RunSnakeRun --upgrade
 ```
 
 ### Running w3af
+Manual analysis:
 ```bash
 W3AF_PROFILING=1 ./w3af_console -s scripts/test.w3af
 ```
+
+Automated analysis using the [collector](https://github.com/andresriancho/collector) tool.
 
 ### Analysis
 Manual analysis:
