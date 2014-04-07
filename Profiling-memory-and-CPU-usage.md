@@ -19,9 +19,14 @@ W3AF_PROFILING=1 ./w3af_console -s scripts/test.w3af
 ```
 
 ### Analysis
+Manual analysis:
+
 ```bash
 runsnake /tmp/yappi-w3af.cpu
+runsnakemem /tmp/meliae-w3af.memory
 ```
+
+Automated analysis using the [w3af-performance-analysis](https://github.com/andresriancho/w3af-performance-analysis) tool.
 
 ### Related source code
 The profiling instrumentation is embedded into `w3af` itself. It was the best way to allow me to collect this information in cases where users wanted to help me debug memory usage issues.
