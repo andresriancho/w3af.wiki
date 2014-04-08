@@ -16,6 +16,7 @@ The [user's guide](http://docs.w3af.org/) contains a whole section explaining ho
 
 ## Contributing
 
+ * [First steps as a contributor](https://github.com/andresriancho/w3af/wiki/First-steps-as-a-contributor)
  * [Contributing 101](https://github.com/andresriancho/w3af/wiki/Contributing-101)
  * [Developer's Guide](https://github.com/andresriancho/w3af/wiki/Developer's-Guide)
 
