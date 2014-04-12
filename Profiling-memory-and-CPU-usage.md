@@ -19,7 +19,7 @@ Manual analysis:
 W3AF_PROFILING=1 ./w3af_console -s scripts/test.w3af
 ```
 
-Automated analysis using the [collector](https://github.com/andresriancho/collector) tool.
+Automated profiling information collection can be done using the [collector](https://github.com/andresriancho/collector) tool.
 
 ### Analysis
 Manual analysis:
