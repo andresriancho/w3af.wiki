@@ -5,7 +5,7 @@
 sudo apt-get install cython
 wget https://launchpad.net/meliae/trunk/0.4/+download/meliae-0.4.0.tar.gz
 tar -zxpvf meliae-0.4.0.tar.gz
-cd meliae-0.4.0.tar.gz
+cd meliae-0.4.0/
 sudo python setup.py install
 
 # Install yappi + RunSnakeRun
