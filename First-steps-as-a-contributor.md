@@ -1,5 +1,3 @@
-## Contributing to the w3af project
-
 You want to contribute? That's awesome! I believe the best path for success is:
 
  * Read [the user's guide](http://docs.w3af.org/en/latest/), and correct any issues you find (typos, things that need clarification, etc.). It should be easy to do that while you read it. The source code for the user's guide is [in the repository](https://github.com/andresriancho/w3af/tree/master/doc/sphinx).
