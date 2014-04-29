@@ -16,4 +16,4 @@ and code it. These are some guidelines that might be helpful:
 If you ever get stuck while following any of the steps above:
 
  * Send an email to the [w3af-develop mailing list](http://w3af.org/community)
- * If you believe we'll fix it faster using IRC, contact Andres Riancho `__apr__` at #w3af channel at the Freenode IRC network.
+ * If you believe we'll fix it faster using IRC, contact Andres Riancho `__apr__` at #w3af channel at the Freenode IRC network. Send me a private message to "wake me up" and then we'll chat on the main channel.
