@@ -41,7 +41,8 @@ Run these commands to merge the release branch into master and tag it.
 
     git flow release publish <version-number> - "Tagging the 1.5 release of the w3af project."    
     git flow release finish <version-number>
-    
+    git push origin <version-number>
+
 ## Community tasks related to a release
 Let the community know about this new release!
 * Send an email to w3af-users and w3af-develop
