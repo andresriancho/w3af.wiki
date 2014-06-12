@@ -109,4 +109,5 @@ cd ~/pch/w3af/
 gem build ghi.gemspec
 sudo gem install ghi-0.9.3.gem
 ghi config --auth andresriancho
+ghi close 3237
 ```
