@@ -109,5 +109,17 @@ cd ~/pch/w3af/
 gem build ghi.gemspec
 sudo gem install ghi-0.9.3.gem
 ghi config --auth andresriancho
-ghi close 3237
+```
+
+And then create this simple script:
+```python
+import sys
+import subprocess
+
+for issue in sys.argv[1:]:
+	print('Closing #%s' % issue)
+	cmd = 'ghi close %s' % issue
+	cmd = cmd.split(' ')
+	p = subprocess.Popen(cmd, stderr=subprocess.PIPE, stdout=subprocess.PIPE)
+	p.communicate()
 ```
