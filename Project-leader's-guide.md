@@ -98,3 +98,15 @@ Keep in mind that this will only compare the master branch.
 
 ### Why aren't they sending pull requests? How do I contact those users?
 Some users have their emails listed in [their github profile](https://github.com/cmaj135). I would recommend sending an email only if the changes they've made are really interesting.
+
+### Managing issues from console
+
+```bash
+cd /tmp/
+git clone https://github.com/stephencelis/ghi.git
+cd ghi
+cd ~/pch/w3af/
+gem build ghi.gemspec
+sudo gem install ghi-0.9.3.gem
+ghi config --auth andresriancho
+```
