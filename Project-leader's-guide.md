@@ -116,10 +116,15 @@ And then create this simple script:
 import sys
 import subprocess
 
-for issue in sys.argv[1:]:
-	print('Closing #%s' % issue)
-	cmd = 'ghi close %s' % issue
-	cmd = cmd.split(' ')
-	p = subprocess.Popen(cmd, stderr=subprocess.PIPE, stdout=subprocess.PIPE)
-	p.communicate()
+while True:
+	try:
+		issue = raw_input('Issue to close (ctrl+c to exit): ')
+	except KeyboardInterrupt:
+		break
+	else:
+		print('Closing #%s' % issue)
+		cmd = 'ghi close %s' % issue
+		cmd = cmd.split(' ')
+		p = subprocess.Popen(cmd, stderr=subprocess.PIPE, stdout=subprocess.PIPE)
+		p.communicate()
 ```
