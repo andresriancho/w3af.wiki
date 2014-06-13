@@ -5,13 +5,13 @@ Thanks to Github's web interface, reviewing a pull request is very simple. These
 
  1. Review the code via github's web
  2. Fetch the code and review it locally
-```text
+```bash
 git remote add righettod https://github.com/righettod/w3af.git
 git fetch righettod remote_branch_name:new_local_branch_name
 git checkout new_local_branch_name
 ```
  3. Run the unittests
-```text
+```bash
 nosetests --config=nose.cfg path/to/tests.py
 git branch -d new_local_branch_name
 ```
@@ -32,21 +32,21 @@ This happens when contributors do NOT follow the [Contributing 101](Contributing
 Since we don't want them to stress a lot around `git` internals, we usually fix these bugs ourselves using the following strategy:
 
  * Get the contributor code:
-```
+```bash
 git remote add righettod https://github.com/righettod/w3af.git
 git fetch righettod remote_branch_name:new_local_branch_name
 ```
  * Review the changes:
-```
+```bash
 git lg
 ```
  * Create a new branch:
-```
+```bash
 git branch feature_x
 git checkout feature_x
 ```
  * Cherry-pick the changes we're interested in:
-```
+```bash
 git cherry-pick A
 git cherry-pick B
 git cherry-pick D
@@ -113,18 +113,28 @@ ghi config --auth andresriancho
 
 And then create this simple script:
 ```python
-import sys
 import subprocess
 
+
+def close_issue(issue):
+    print('Closing #%s' % issue)
+    cmd = 'ghi close %s' % issue
+    cmd = cmd.split(' ')
+    p = subprocess.Popen(cmd, stderr=subprocess.PIPE, stdout=subprocess.PIPE)
+    p.communicate()
+
+
 while True:
-	try:
-		issue = raw_input('Issue to close (ctrl+c to exit): ')
-	except KeyboardInterrupt:
-		break
-	else:
-		print('Closing #%s' % issue)
-		cmd = 'ghi close %s' % issue
-		cmd = cmd.split(' ')
-		p = subprocess.Popen(cmd, stderr=subprocess.PIPE, stdout=subprocess.PIPE)
-		p.communicate()
+    try:
+        issue = raw_input('Issue to close (ctrl+c to exit): ')
+    except KeyboardInterrupt:
+        break
+    else:
+        if issue.isdigit():
+            close_issue(issue)
+        elif '-' in issue:
+            start = issue.split('-')[0]
+            end = issue.split('-')[1]
+            for i in xrange(int(start), int(end) + 1):
+                close_issue(str(i))
 ```
