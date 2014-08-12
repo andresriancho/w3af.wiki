@@ -101,40 +101,4 @@ Some users have their emails listed in [their github profile](https://github.com
 
 ### Managing issues from console
 
-```bash
-cd /tmp/
-git clone https://github.com/stephencelis/ghi.git
-cd ghi
-cd ~/pch/w3af/
-gem build ghi.gemspec
-sudo gem install ghi-0.9.3.gem
-ghi config --auth andresriancho
-```
-
-And then create this simple script:
-```python
-import subprocess
-
-
-def close_issue(issue):
-    print('Closing #%s' % issue)
-    cmd = 'ghi close %s' % issue
-    cmd = cmd.split(' ')
-    p = subprocess.Popen(cmd, stderr=subprocess.PIPE, stdout=subprocess.PIPE)
-    p.communicate()
-
-
-while True:
-    try:
-        issue = raw_input('Issue to close (ctrl+c to exit): ')
-    except KeyboardInterrupt:
-        break
-    else:
-        if issue.isdigit():
-            close_issue(issue)
-        elif '-' in issue:
-            start = issue.split('-')[0]
-            end = issue.split('-')[1]
-            for i in xrange(int(start), int(end) + 1):
-                close_issue(str(i))
-```
+There is a really simple tool called [`multi-close.py`](https://github.com/andresriancho/w3af-misc/blob/master/github/multi-close.py) which allows the project leader to close issues from the command line.
