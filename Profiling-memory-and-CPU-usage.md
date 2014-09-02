@@ -16,7 +16,7 @@ sudo pip install RunSnakeRun --upgrade
 ### Running w3af
 Manual analysis:
 ```bash
-W3AF_PROFILING=1 ./w3af_console -s scripts/test.w3af
+W3AF_CPU_PROFILING=1 ./w3af_console -s scripts/test.w3af
 ```
 
 Automated profiling information collection can be done using the [collector](https://github.com/andresriancho/collector) tool.
