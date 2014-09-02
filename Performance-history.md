@@ -6,8 +6,9 @@ The raw data is stored in a private S3 bucket named `w3af-performance-data`. If 
 # 1 Sep 2014
 
 ## Meta-data
-w3af revision: [15e96da](https://github.com/andresriancho/w3af/commit/15e96daaee46bb8fb3759d4034840fd7f211f39c)
-collector revision: [2f8bf50](https://github.com/andresriancho/collector/commit/2f8bf501fffa6cb51b2363688ff2e675c8df940f)
+ * w3af revision: [15e96da](https://github.com/andresriancho/w3af/commit/15e96daaee46bb8fb3759d4034840fd7f211f39c)
+ * collector revision: [2f8bf50](https://github.com/andresriancho/collector/commit/2f8bf501fffa6cb51b2363688ff2e675c8df940f)
+ * w3af-performance-analysis revision [ac3211d](https://github.com/andresriancho/w3af-performance-analysis/commit/ac3211dfe65816b674441cf9c409d29c4dbb868e)
 
 ## Performance information
 
