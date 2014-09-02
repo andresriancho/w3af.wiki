@@ -423,3 +423,24 @@ Core status summary
         Audit queue size: 262
         Requests sent: 2802
 ```
+
+# 1 Sep 2014
+
+## Description
+Increased the run time for w3af to 15min
+
+## Meta-data
+ * w3af revision: [15e96da](https://github.com/andresriancho/w3af/commit/15e96daaee46bb8fb3759d4034840fd7f211f39c)
+ * collector revision: [19e276d](https://github.com/andresriancho/collector/commit/19e276dcc6fc8255de2048e70540ae85a7e9b58e)
+ * w3af-performance-analysis revision [ac3211d](https://github.com/andresriancho/w3af-performance-analysis/commit/ac3211dfe65816b674441cf9c409d29c4dbb868e)
+
+## Performance information
+
+### First run
+```
+TODO
+```
+### Second run
+```
+TODO
+```
