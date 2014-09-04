@@ -21,3 +21,5 @@ All urllib2 handlers (which are used by the `extended_urllib.py` module) raise e
  * The request still fails and a `HTTPRequestException` is raised
  * Your code catches `HTTPRequestException` and re-sends the request. It does this in a loop, three times.
  * The result is that the request was sent (or at least w3af tried to) 9 times.
+
+## Overriding the default exception handler
