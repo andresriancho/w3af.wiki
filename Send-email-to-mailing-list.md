@@ -13,6 +13,7 @@ In order to have an active community, it is very important for all of the member
 Thanks and welcome to the w3af community!
 
 [0] https://lists.sourceforge.net/lists/listinfo/w3af-users
+
 [1] https://lists.sourceforge.net/lists/listinfo/w3af-develop
 
 Regards,
