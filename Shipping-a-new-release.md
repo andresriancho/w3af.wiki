@@ -7,7 +7,7 @@ The steps for building a new distributable package change a lot depending on the
 Only core w3af developers and package maintainers (like Debian, Fedora, FreeBSD package maintainers) will find this section useful, these are the main steps that we'll go through:
 
 * Create the release branch
-* Set release version
+* Set release version using [semantic versioning](http://semver.org/)
 * Update the CHANGELOG file
 * Create the source code documentation using [Sphinx](http://sphinx-doc.org/)
 * Create distributable package
@@ -16,7 +16,7 @@ Only core w3af developers and package maintainers (like Debian, Fedora, FreeBSD 
 * Community tasks related to a release
 
 ## Create the release branch
-Choose a version number and then run the following command:
+Choose a version number (according to [semantic versioning](http://semver.org/)) and then run the following command:
 
     git flow release start <version-number>
 
