@@ -40,3 +40,6 @@ Automated analysis using the [w3af-performance-analysis](https://github.com/andr
 The profiling instrumentation is embedded into `w3af` itself. It was the best way to allow me to collect this information in cases where users wanted to help me debug memory usage issues.
 
 [The source code](https://github.com/andresriancho/w3af/tree/develop/w3af/core/controllers/profiling) is pretty simple to understand.
+
+## Documentation
+There's documentation on [how w3af uses memory](https://github.com/andresriancho/w3af/wiki/Memory-usage-in-w3af) which you might want to read.
