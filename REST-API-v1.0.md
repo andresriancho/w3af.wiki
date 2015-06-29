@@ -18,32 +18,32 @@ Scan results will be removed each time you start a new scan, or shutdown the `w3
 Before reading the list, please note that the methods might not be exposed one-to-one. In other words, there might be two or more methods listed below which are going to be called when accessing one REST API path.
 
 ### w3afCore.py
- * [start](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/w3afCore.py#L146)
- * [stop](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/w3afCore.py#L291)
- * [pause](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/w3afCore.py#L345)
+ * [start](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/w3afCore.py)
+ * [stop](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/w3afCore.py)
+ * [pause](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/w3afCore.py)
 
 ### plugins.py
- * [set_plugin_options](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/plugins.py#L90)
- * [get_plugin_options](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/plugins.py#L110)
- * [get_all_enabled_plugins](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/plugins.py#L126)
- * [get_enabled_plugins](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/plugins.py#L129)
- * [set_plugins](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/plugins.py#L132)
- * [get_plugin_list](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/plugins.py#L232)
+ * [set_plugin_options](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/plugins.py)
+ * [get_plugin_options](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/plugins.py)
+ * [get_all_enabled_plugins](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/plugins.py)
+ * [get_enabled_plugins](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/plugins.py)
+ * [set_plugins](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/plugins.py)
+ * [get_plugin_list](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/plugins.py)
 
 ### status.py
- * [get_status](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/status.py#L67)
- * [is_running](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/status.py#L128)
- * [is_paused](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/status.py#L135)
- * [get_run_time](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/status.py#L138)
- * [get_scan_time](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/status.py#L138)
- * [get_rpm](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/status.py#L157)
+ * [get_status](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/status.py)
+ * [is_running](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/status.py)
+ * [is_paused](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/status.py)
+ * [get_run_time](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/status.py)
+ * [get_scan_time](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/status.py)
+ * [get_rpm](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/status.py)
 
 ### target.py
- * [set_options](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/controllers/core_helpers/target.py#L122) which is used to configure the scan target
+ * [set_options](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/core_helpers/target.py) which is used to configure the scan target
 
 ### knowledgebase.py
- * [get](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/data/kb/knowledge_base.py#L310)
- * [get_all_known_urls](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/data/kb/knowledge_base.py#L483)
- * [get_all_known_fuzzable_requests](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/data/kb/knowledge_base.py#L514)
- * [get_all_vulns](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/data/kb/knowledge_base.py#L119)
- * [get_all_infos](https://github.com/andresriancho/w3af/blob/feature/module/w3af/core/data/kb/knowledge_base.py#L125)
+ * [get](https://github.com/andresriancho/w3af/blob/master/w3af/core/data/kb/knowledge_base.py)
+ * [get_all_known_urls](https://github.com/andresriancho/w3af/blob/master/w3af/core/data/kb/knowledge_base.py)
+ * [get_all_known_fuzzable_requests](https://github.com/andresriancho/w3af/blob/master/w3af/core/data/kb/knowledge_base.py)
+ * [get_all_vulns](https://github.com/andresriancho/w3af/blob/master/w3af/core/data/kb/knowledge_base.py)
+ * [get_all_infos](https://github.com/andresriancho/w3af/blob/master/w3af/core/data/kb/knowledge_base.py)
