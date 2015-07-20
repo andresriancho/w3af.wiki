@@ -10,7 +10,7 @@ There are basically two different types of w3af developers:
 
 ## IDE
 
-Each developer can choose his own IDE to work with w3af, but we're using Eclipse with [PyDev](http://www.pydev.org) for framework development. Please follow the steps in the [Eclipse, PyDev and EGit setup](https://github.com/andresriancho/w3af/wiki/Eclipse,-PyDev-and-EGit-setup) to get your Eclipse environment working with w3af in order to have code completion for w3af classes, references (ctrl + click over a class), fast code search with (ctrl+shift+R) and all the other Eclipse goodies.
+Each developer can choose his own IDE to work with w3af, but we recommend PyCharm.
 
 ## Extra tools
 
@@ -63,16 +63,18 @@ And if you want to only run the test cases that failed in the previous run, whic
 TDD freak? Then you'll want to install the randomize plugin ([read this](https://github.com/nose-devs/nose/issues/31)) and run your tests with --randomize.
 
 ## Running the test suite
-Our test suite requires a running [moth](https://github.com/andresriancho/w3af-moth) VM to have a set of vulnerable web applications. For setting up this VM just follow these steps:
+Our test suite requires you to run several test applications, all of them are dockerized and are started by running `docker-compose --project-name test-dependencies --file w3af/core/controllers/ci/test-compose.yml up`
 
-1. Install a vanilla Ubuntu server 12.04
-2. Clone moth's repository into /var/www/
-3. Setup apache to use the configuration available in moth's repo to have the virtual hosts setup
-4. In your workstation setup `/etc/hosts` to point `moth` to the IP address of the virtual system
+Once all the containers are running the test suite needs to know where to find the services:
+
+```bash
+echo "127.0.0.1:8000" > /tmp/moth-http.txt
+echo "127.0.0.1:8001" > /tmp/moth-https.txt
+```
 
 ## Continuous integration
 
-We're using [Jenkins-CI](https://jenkins-ci.org/) for continuous integration. The CI server is still being built and kind of unstable.
+We're using [CircleCI](https://circleci.com/gh/andresriancho/w3af) for continuous integration. CircleCI provides free builds for open source projects, to access our builds just create a CI user (free) with your GitHub account.
 
 ## Debugging
 
@@ -173,11 +175,12 @@ Only contributors with write access to the w3af repository can create branches. 
 ## .gitconfig
 **.gitconfig** is your friend, here are some aliases we recommend (please make sure you collapse long lines into one line after copy+paste):
 
-    [alias]
-    lg = log --graph --all --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) 
-         %C(white)%s%C(reset) %C(bold white)— %an%C(reset)%C(bold yellow)%d%C(reset)' --abbrev-commit
-         --date=relative
-
+```ini
+[alias]
+lg = log --graph --all --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) 
+     %C(white)%s%C(reset) %C(bold white)— %an%C(reset)%C(bold yellow)%d%C(reset)' --abbrev-commit
+     --date=relative
+```
 After that `git lg` should show you an easy to read, graphical output.
 
 ## Git commands
