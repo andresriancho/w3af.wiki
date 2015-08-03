@@ -8,5 +8,5 @@ This open source software identifies more than 200 unique vulnerabilities, which
 
 ## Main features
  * **200+ unique vulnerabilities identified**
- * **High link coverage**: `w3af` is
- * **Three**
+ * **High link coverage**: `w3af` is able to crawl complex applications
+ * **Low false positive rate** reduces the time required to analyze and fix the potential vulnerabilities in your application
