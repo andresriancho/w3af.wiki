@@ -23,7 +23,7 @@ sudo pip install pylint --upgrade
 We recommend you use pip instead of `apt-get install pylint` because you'll get a more recent version of the tool. And then run the following command:
 
 ```bash
-pylint --additional-builtins=_ -E plugins/audit/new_module_you_developed.py
+pylint --additional-builtins=_ -E plugins/audit/new_plugin.py
 ```
 
 `w3af` is a rather complex piece of software and pylint raises several false positives if run without custom plugins and configuration settings. If you want to run `pylint` against the whole w3af code base I recommend using [test_pylint.py](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/tests/test_pylint.py)
@@ -42,13 +42,14 @@ You can run all of w3af's unittests with the following command:
 
 ```bash
 cd w3af/
-nosetests --with-yanc --with-doctest --doctest-result-variable=_abc_ --doctest-tests \
-          --exclude-dir-file=exclude_dirs.txt --with-sneazr-pynotify --with-timer
+nosetests --with-yanc --with-doctest --doctest-result-variable=_abc_ \
+          --doctest-tests --exclude-dir-file=exclude_dirs.txt \
+          --with-sneazr-pynotify --with-timer
 ```
 
 This is the content of exclude_dirs.txt:
 
-```
+```text
 core/ui/gui/
 plugins/discovery/oHalberd
 ```
@@ -56,14 +57,11 @@ plugins/discovery/oHalberd
 Alternatively, you can download the [nose.cfg](https://raw.github.com/andresriancho/w3af-qa/master/nose/nose.cfg) file from our [w3af-qa](https://raw.github.com/andresriancho/w3af-qa) repository, save it to the project root and run the tests using this shorter syntax:
 
 ```bash
-wget https://raw.github.com/andresriancho/w3af-qa/master/nose/nose.cfg # You only need to run this once
+# You only need to run this once
+wget https://raw.github.com/andresriancho/w3af-qa/master/nose/nose.cfg
+
+# And then
 nosetests --config=nose.cfg
-```
-
-If you want to measure test coverage, you can also use nosetests:
-
-```bash
-nosetests --config=nose.cfg --with-coverage --cover-package=core.data.parsers core/data/parsers/
 ```
 
 In order to run *only the smoke tests* you can run:
