@@ -40,42 +40,59 @@ Once again, please note that we use [mock](http://www.voidspace.org.uk/python/mo
 
 You can run all of w3af's unittests with the following command:
 
-    cd w3af/
-    nosetests --with-yanc --with-doctest --doctest-result-variable=_abc_ --doctest-tests \
-              --exclude-dir-file=exclude_dirs.txt --with-sneazr-pynotify --with-timer
+```bash
+cd w3af/
+nosetests --with-yanc --with-doctest --doctest-result-variable=_abc_ --doctest-tests \
+          --exclude-dir-file=exclude_dirs.txt --with-sneazr-pynotify --with-timer
+```
 
 This is the content of exclude_dirs.txt:
 
-    core/ui/gui/
-    plugins/discovery/oHalberd
+```
+core/ui/gui/
+plugins/discovery/oHalberd
+```
 
 Alternatively, you can download the [nose.cfg](https://raw.github.com/andresriancho/w3af-qa/master/nose/nose.cfg) file from our [w3af-qa](https://raw.github.com/andresriancho/w3af-qa) repository, save it to the project root and run the tests using this shorter syntax:
 
-    wget https://raw.github.com/andresriancho/w3af-qa/master/nose/nose.cfg # You only need to run this once
-    nosetests --config=nose.cfg
+```bash
+wget https://raw.github.com/andresriancho/w3af-qa/master/nose/nose.cfg # You only need to run this once
+nosetests --config=nose.cfg
+```
 
 If you want to measure test coverage, you can also use nosetests:
 
-    nosetests --config=nose.cfg --with-coverage --cover-package=core.data.parsers core/data/parsers/
+```bash
+nosetests --config=nose.cfg --with-coverage --cover-package=core.data.parsers core/data/parsers/
+```
 
 In order to run *only the smoke tests* you can run:
 
-    nosetests --config=nose.cfg -a smoke core/data/parsers/
+```
+nosetests --config=nose.cfg -a smoke core/data/parsers/
+```
 
 And if you want to only run the test cases that failed in the previous run, which is perfect for running until all cases in a directory pass and then run all the tests again:
 
-    nosetests --config=nose.cfg --failed --with-id core/data/parsers/
+```
+nosetests --config=nose.cfg --failed --with-id core/data/parsers/
+```
 
 TDD freak? Then you'll want to install the randomize plugin ([read this](https://github.com/nose-devs/nose/issues/31)) and run your tests with --randomize.
 
 ## Running the test suite
-Our test suite requires you to run several test applications, all of them are dockerized and are started by running `docker-compose --project-name test-dependencies --file w3af/core/controllers/ci/test-compose.yml up`
+Our test suite requires you to run several test applications, all of them are dockerized and are started by running:
+
+```
+cd w3af/tests/
+docker-compose up -d
+```
 
 Once all the containers are running the test suite needs to know where to find the services:
 
 ```bash
-echo "127.0.0.1:8000" > /tmp/moth-http.txt
-echo "127.0.0.1:8001" > /tmp/moth-https.txt
+cd w3af/
+w3af/tests/add-test-routes.sh
 ```
 
 ## Continuous integration
@@ -89,7 +106,7 @@ One of the neatest tricks for debugging w3af is to run this command in a console
 HTTP_PROXY=127.0.0.1:8080 nosetests --config=nose.cfg plugins/tests/attack/test_rfi.py
 ```
 
-Which will route all HTTP traffic through a local proxy (burp, zap, etc.) which will allow you to view a very clear log of what w3af is sending to the wire.
+Which will route all HTTP traffic through a local proxy (burp, ZAP, etc.) which will allow you to view a very clear log of what w3af is sending to the wire.
 
 # Code conventions
 
@@ -100,9 +117,9 @@ Which will route all HTTP traffic through a local proxy (burp, zap, etc.) which 
 Keep in mind that we don't usually add new dependencies to the project, and if we do we need to verify the following:
  * The license is [GPL compatible](http://en.wikipedia.org/wiki/License_compatibility#GPL_compatibility)
  * The library is stable and maintained
- * Unless there is no other way around it, we recommend using pure-python libraries.
- * Since this changes the packaging of w3af, please ask in w3af-develop about adding a new dependency
- * If a new dependency is added you need to check for correct installation at the dependency_check.py files. There is one file that checks w3af-wide dependencies and another that checks the dependencies for the GTK user interface. Make sure you modify the corresponding file.
+ * Unless there is no other way around it, or the performance of the C library is much better, we recommend using pure-python libraries.
+ * Since this changes the packaging of w3af, please ask in `w3af-develop` about adding a new dependency
+ * If a new dependency is added you need to check for correct installation at the [dependency check](https://github.com/andresriancho/w3af/tree/master/w3af/core/controllers/dependency_check) module. There is one file that checks w3af-wide dependencies and another that checks the dependencies for the GTK user interface. Make sure you modify the corresponding file.
 
 # SDLC
 
@@ -124,7 +141,9 @@ Or have a look at one of these screen casts:
 
 Create a fork by clicking [here](https://github.com/andresriancho/w3af/fork). Clone w3af's fork from your github user URL and call it `w3af_<user>`. Make sure you replace both instances of `<user>` in the next line:
 
-    git clone git@github.com:<user>/w3af.git w3af_<user>
+```text
+git clone git@github.com:<user>/w3af.git w3af_<user>
+```
 
 ## Keep your repository updated
 
@@ -134,24 +153,31 @@ After you fork our repository we'll continue to work on it, so your copy will ge
  
 Set the remote upstream repository to w3af's main repo
 
-    git remote add upstream git@github.com:andresriancho/w3af.git
+```bash
+git remote add upstream git@github.com:andresriancho/w3af.git
+```
  
 Retrieve the updates from the upstream repository
 
-    git fetch upstream
+```bash
+git fetch upstream
+```
  
 Make sure that you know what you're getting from upstream and what is in your master
 
-    git log upstream/master ^master
-    git log ^upstream/master master
+```bash
+git log upstream/master ^master
+git log ^upstream/master master
+```
  
 If everything is good, you can merge upstream into your clone
-
-    git merge upstream/master
- 
+```bash
+git merge upstream/master
+```
 Now you're ready to update your fork
-
-    git push origin master
+```bash
+git push origin master
+```
 
 ## Sending pull requests
 
