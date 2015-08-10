@@ -16,11 +16,17 @@ Each developer can choose his own IDE to work with w3af, but we recommend PyChar
 
 [pylint](http://www.pylint.org/) is a code verifier for Python. All pull requests, patches, etc. which are submitted to us via github **'must be reviewed by pylint first**'. In all systems with pip installed you can install get the latest pylint by running:
 
-    sudo pip install pylint --upgrade
+```bash
+sudo pip install pylint --upgrade
+```
 
 We recommend you use pip instead of `apt-get install pylint` because you'll get a more recent version of the tool. And then run the following command:
 
-    pylint --additional-builtins=_ -E plugins/audit/new_module_you_developed.py
+```bash
+pylint --additional-builtins=_ -E plugins/audit/new_module_you_developed.py
+```
+
+`w3af` is a rather complex piece of software and pylint raises several false positives if run without custom plugins and configuration settings. If you want to run `pylint` against the whole w3af code base I recommend using [test_pylint.py](https://github.com/andresriancho/w3af/blob/master/w3af/core/controllers/tests/test_pylint.py)
 
 ## Unit testing
 
