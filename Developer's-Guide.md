@@ -221,3 +221,7 @@ After that `git lg` should show you an easy to read, graphical output.
 # Releasing a new version of w3af
 
 Releasing a new version of w3af is much more than just building the new "bz2 package"! For instructions about the technical and community tasks around a release, please visit our [shipping a new release](Shipping-a-new-release) page.
+
+# circle.yml
+
+[circle.yml](https://github.com/andresriancho/w3af/blob/master/circle.yml) is the configuration file for CircleCI, most of the steps are well documented and are run in the order which appear in the `yml` file. If at any point you're in doubt about how to run `w3af` tests just check how we're doing it there. This wiki might become outdated but the `circle.yml` file wont!
