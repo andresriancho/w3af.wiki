@@ -17,7 +17,7 @@ git config --global user.email "your@email.com"
 ```bash
 git clone --recursive git@github.com:<username>/w3af.git
 cd w3af
-git branch <feature_name> origin/master
+git branch <feature_name> origin/develop
 git checkout <feature_name>
 ```
 * Modify w3af's source code and **test it as much as possible**
