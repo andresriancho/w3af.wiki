@@ -1,3 +1,25 @@
+# Introduction
+
+During the years I've developed the w3af framework I've found myself in two different situations when dealing with performance:
+ # I know module / plugin X has issues, but I'm unaware of where the issue is
+ # I want to know the most CPU / memory / network consuming areas of w3af
+
+The first question is easier to answer, and usually is done using [line_profiler](https://github.com/rkern/line_profiler) as follows:
+
+```
+pip install line_profiler
+
+# Decorate the methods you're interested in using @profile
+
+kernprof -o w3af_console.lprof -v -l w3af_console -s scripts/some-script.w3af
+
+# Let the framework run for N minutes
+# Ctrl+c
+# Analyze the results
+```
+
+To get an answer to the second question more complicated profiling code is required. The rest of this wiki page explains how to do it.
+
 ### Installing requirements
 
 ```bash
