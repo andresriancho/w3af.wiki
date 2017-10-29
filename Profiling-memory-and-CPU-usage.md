@@ -1,8 +1,8 @@
 # Introduction
 
 During the years I've developed the w3af framework I've found myself in two different situations when dealing with performance:
- # I know module / plugin X has issues, but I'm unaware of where the issue is
- # I want to know the most CPU / memory / network consuming areas of w3af
+ 1. I know module / plugin X has issues, but I'm unaware of where the issue is
+ 2. I want to know the most CPU / memory / network consuming areas of w3af
 
 The first question is easier to answer, and usually is done using [line_profiler](https://github.com/rkern/line_profiler) as follows:
 
