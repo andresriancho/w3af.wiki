@@ -23,7 +23,7 @@ The browser process will be responsible for:
  * Two-way communication with the wrapper: receive instructions such as "load page X", "click on Y", "return status", "return DOM". And also send requests like "please fill this form".
  * The browser process needs to have JS code injected into the page in order to click / instrument the page.
 
-All browsers are run in different sub-processes, with the goal to kill them if they become unresponsive and "bypass the GIL".
+All browsers are run in different sub-processes, with the goal to kill them if they become unresponsive and "bypass the GIL". There will be around 10 processes running browsers in w3af.
 
 The HTTP proxy is responsible for capturing all HTTP requests sent by the browser processes. This allows us to capture new injection points.
 
