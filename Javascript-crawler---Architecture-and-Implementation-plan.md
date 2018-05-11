@@ -25,6 +25,8 @@ The browser process will be responsible for:
 
 All browsers are run in different sub-processes, with the goal to kill them if they become unresponsive and "bypass the GIL".
 
+The HTTP proxy is responsible for capturing all HTTP requests sent by the browser processes. This allows us to capture new injection points.
+
 ## Implementation steps
 
 ### Proof of concept
