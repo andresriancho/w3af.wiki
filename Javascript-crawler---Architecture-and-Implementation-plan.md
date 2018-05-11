@@ -1,8 +1,29 @@
 ## Goal
 The goal of this document is to define how the JavaScript crawler feature is going to work, and the steps required to implement it.
 
-## Architecture
+## Architecture diagram
 ![](https://user-images.githubusercontent.com/865200/39933539-a5859b36-5519-11e8-8413-ccff5bd12d80.png)
+
+## Architecture
+
+The JS crawler will become part of the `web_spider` plugin, where we'll add the browser wrapper. The wrapper should have a very simple API:
+ * `start()` creates all the browser processes and prepares to work
+ * `load(uri)` loads a `uri` in a browser engine. Returns a `task-id`
+ * `is_ready(task_id)` returns `True` when the `uri` has been loaded
+ * `get_fuzzable_requests(task_id)` returns a list of all the HTTP requests which were sent by the browser while loading the URI associated with the `task_id`
+ * `kill(task_id)` kills the browser associated with the `task_id`
+
+The wrapper responsibilities are:
+ * Starting new browser processes using a multiprocessing pool (`Pebble`)
+ * Starting an HTTP proxy
+ * Configuring the browsers to navigate via the proxy
+ * Two-way communication with the browser
+
+The browser process will be responsible for:
+ * Two-way communication with the wrapper: receive instructions such as "load page X", "click on Y", "return status", "return DOM". And also send requests like "please fill this form".
+ * The browser process needs to have JS code injected into the page in order to click / instrument the page.
+
+All browsers are run in different sub-processes, with the goal to kill them if they become unresponsive and "bypass the GIL".
 
 ## Implementation steps
 
