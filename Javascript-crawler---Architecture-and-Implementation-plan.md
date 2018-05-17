@@ -44,5 +44,12 @@ The crawler is now extended to fill forms and submit them.
 
 This is the final step in the implementation and will give users great value. This final step is making w3af interact with the site like any real-life user would.
 
+### Login forms
+In some rare cases the application login form uses multiple redirects and potentially JS to authenticate the user after username / password are entered into the form.
+
+Currently users could write a specific `auth` plugin to handle that case, even without JS support, the plugin can have hard-coded steps to run, regular expressions, etc. that will mimic the same thing a browser would do. The bad thing about this is that most users won't write the plugin and instead will stop using w3af.
+
+This is a nice to have, but... the authentication plugins should be able to handle JavaScript too. It would be nice to have a new `auth` plugin where the user could enter (maybe?) a CSS selector of the inputs to fill, a CSS selector of the button to press, and then the browser will do all the steps and return the cookie to the framework.
+
 ## References
  * [GitHub Issue #1796](https://github.com/andresriancho/w3af/issues/1796)
