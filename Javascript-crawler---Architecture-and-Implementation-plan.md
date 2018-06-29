@@ -34,10 +34,6 @@ The proof of concept step allows us to confirm that the architecture meets all t
 
 The proof of concept step will only send the URL to the browser and wait for it to complete loading. During this load phase the site might redirect the user to another location using JS, send XMLHTTPRequests, etc. All of those HTTP requests will be captured and were invisible to w3af without the browser engine.
 
- - [ ] Configure Chrome to use the local proxy
- - [ ] Start Chrome with a different session to prevent breaking something related to the w3af user, or being affected by the user's extensions
- - [ ] Remove any "security headers" which come from the server in HTTP responses, example: HSTS and certificate pinning.
-
 ### Click on links
 The crawler is now extended to click on links, buttons, etc.
 
