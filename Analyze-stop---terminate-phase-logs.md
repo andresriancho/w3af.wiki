@@ -1,4 +1,4 @@
 ```
-ls -t /tmp/*debug*log | head -n1 | xargs egrep -e '(The user stopped the core|Calling terminate|terminate|No more tasks|consumer join|thread was not alive|consumer in_queue|seconds to join|Joining all consumers|Maximum crawl time limit hit|maximum scan time|call to terminate|received the POISON_PILL|POISON_PILL|has finished|Exception found|_teardown|exception was raised|exception was found|seconds running .*end)' | grep -v get_eta
+ls -t /tmp/*debug*log | head -n1 | xargs egrep -e '(The user stopped the core|Calling terminate|terminate|No more tasks|consumer join|thread was not alive|consumer in_queue|seconds to join|Joining all consumers|Maximum crawl time limit hit|maximum scan time|call to terminate|received the POISON_PILL|User pressed Ctrl|POISON_PILL|has finished|Exception found|_teardown|exception was raised|exception was found|seconds running .*end)' | grep -v get_eta
 
 ```
