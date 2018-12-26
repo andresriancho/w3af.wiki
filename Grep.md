@@ -11,5 +11,5 @@ ls -t /tmp/*debug*log | head -n1 | xargs egrep -e '(The user stopped the core|Ca
 Grep for messages associated with HTTP connection pool:
 
 ```
-egrep -i -e '(There are no connections|connection pool stats|with more in use|Waiting for one|waited too long|MAX_CONN)' ~/Dropbox/w3af/scan-logs/122-2.log
+egrep -i -e '(There are no connections|connection pool stats|with more in use|Waiting for one|for a connection to be available in the pool|waited too long|MAX_CONN|has been in)' ~/w3af/scan-logs/122-2.log 
 ```
