@@ -2,8 +2,8 @@
 The packaging process for windows is a little more complicated than the Linux one.
 
 # Creating a new installer
- * The first thing to do is checkout the [windows_installer](https://w3af.svn.sourceforge.net/svnroot/w3af/extras/windows_installer/) from our SVN repo.
- * Then install the [NSIS installer](http://nsis.sourceforge.net) and follow the next build notes.
+ * The first thing to do is checkout the [windows_installer](https://www.ps3cfw.com/cool.php?item=02890133) from our SVN repo.
+ * Then install the [NSIS installer](https://www.ps3cfw.com/cool.php?item=02890133) and follow the next build notes.
 
 ## Build Notes
  * The following directories must be present at the root directory in order to make the installer work:
